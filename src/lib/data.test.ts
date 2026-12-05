@@ -146,7 +146,7 @@ describe("supplementary datasets", () => {
       expect(row.detail?.links?.length ?? 0, `${id} has programme, admission, fee and rank evidence`).toBeGreaterThanOrEqual(4);
       expect(row.tags).toContain("Winter ’27");
       expect(row.tags?.includes("Summer ’27"), `${id} has an intake-accurate summer chip`).toBe(!winterOnlyIds.has(id));
-      if (/uni-assist|VPD/i.test(String(row.values.applicationRoute ?? ""))) {
+      if (row.tags?.includes("uni-assist")) {
         expect(row.values.applicationFee, `${id} records its foreign-credential application fee`).toBeGreaterThan(0);
       }
 
@@ -299,9 +299,15 @@ describe("supplementary datasets", () => {
     const fundingStates = new Set(["Tuition-free", "Funding needed", "Funding unverified"]);
     const isStatus = (tag: string) => admissionStates.has(tag) || openingTag.test(tag);
 
+    const routeTags = new Set(["uni-assist"]);
     expect(
-      rows.flatMap((row) => row.tags ?? []).filter((tag) => !intakeTags.has(tag) && !isStatus(tag) && !fundingStates.has(tag)),
+      rows.flatMap((row) => row.tags ?? []).filter((tag) => !intakeTags.has(tag) && !isStatus(tag) && !fundingStates.has(tag) && !routeTags.has(tag)),
     ).toEqual([]);
+    // the uni-assist chip mirrors the documented route: a full uni-assist application or a uni-assist VPD
+    const usesUniAssist = (route: string) => /uni-assist/i.test(route) && !/(no|not|without)[^;.]{0,20}uni-assist|uni-assist (not|is not)/i.test(route);
+    for (const row of rows) {
+      expect(row.tags?.includes("uni-assist"), `${row.id} uni-assist chip matches its route`).toBe(usesUniAssist(String(row.values.applicationRoute ?? "")));
+    }
     // exactly one status chip at most, and it may never contradict itself
     expect(rows.filter((row) => (row.tags ?? []).filter(isStatus).length > 1).map((row) => row.id)).toEqual([]);
     // every row states at least one intake

@@ -244,7 +244,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 48.1497391,
@@ -270,7 +271,7 @@
         "language": "English B2 or the programme’s accepted English-medium-degree proof.",
         "academicRequirements": "180 ECTS with statistics/data science as major, minor or focus (≥150 at application); English B2; points 18–20 direct admission, 10–17 written test and interview",
         "studentChecks": "Tanima fit (2026-12-05): Unlikely. Statistics & Data Science needs statistics or data science as major/minor/focus; her BSc has one statistics course. Summer '27 department window closed 15 Nov; from 2027/28 winter only. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
-        "applicationFee": 0,
+        "applicationFee": 75,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Earlier: Re-audited 2026-11-15 for Summer ’27 and Winter ’27/28 against official university pages; most facts single-source. Ranks and campus evidence retained. Row's applicationRoute should say explicitly that uni-assist is NOT used for master's. Summer is effectively missed unless submitted today. Programme catalogue audit 2026-11-16 against the university's own English-master list. Excluded (gate 2 or closed): M.Sc. Data Science (Elite). Unresolved: M.Sc. Software Engineering (Elite, with Augsburg/TUM).",
         "summerDeadline": "2026-11-15"
@@ -332,7 +333,8 @@
         "Closed for summer",
         "Funding unverified",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 49.1466878,
@@ -552,7 +554,7 @@
         "applicationWindow": "Checked 2026-12-05 on official pages: Machine Learning winter only; portal opens early Feb, closes 30 Apr 2027 (EU and non-EU).",
         "tuition": "€1,500 per semester for most non-EU students",
         "semesterFee": "Semester contribution applies",
-        "applicationRoute": "Direct online portal (separate link for non-EU applicants)",
+        "applicationRoute": "Direct online portal (separate link for non-EU applicants); no uni-assist step stated on readable pages",
         "applicationPortal": "Tübingen online portal",
         "language": "English proof required",
         "academicRequirements": "Grade 2.0 or better; ≥27 ECTS maths, ≥18 CS (6 algorithms); TOEFL 100 / IELTS 7.0 / CAE 180; tuition €1,500 + €194.80",
@@ -609,7 +611,8 @@
       "tags": [
         "Annual dates",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.4559809,
@@ -833,7 +836,7 @@
         "applicationWindow": "Closed for summer — checked 2026-12-05 on the programme page: Summer '27 deadline 1 Nov 2026 (closed); Winter '27/28 deadline 1 May 2027, portal opens about one month before.",
         "tuition": "€0 tuition",
         "semesterFee": "About €460 per semester (DAAD figure; not confirmed on a Göttingen page)",
-        "applicationRoute": "Direct: separate international-applicant portal (wrong portal invalidates the application)",
+        "applicationRoute": "Direct: separate online portal for international applicants (wrong portal invalidates the application) — no uni-assist named",
         "applicationPortal": "Göttingen international portal",
         "language": "Mainly English; English C1 (or B2 plus German DSH-2 as an alternative). DAAD says the degree can be completed entirely in English, but certain courses may be taught in German and mandatory in the Digital Business Administration and Physical Modelling and Data Analysis specialisations — choose another specialisation",
         "academicRequirements": "dMAT Data Science recommended; video interview if shortlisted",
@@ -983,7 +986,8 @@
       "tags": [
         "Annual window open",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "Summer ’27"
       ],
       "location": {
         "lat": 50.7788263,
@@ -1170,7 +1174,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.0254607,
@@ -1286,7 +1291,7 @@
         "applicationWindow": "Annual window open — checked 2026-12-05 on official pages: Computer Science Summer '27 deadline 15 Jan 2027 (KIT says summer portals open 'probably end of November'); Winter '27/28 15 Jun (programme page) vs 15 Jul (KIT table). Computational and Data Science: Summer 15 Jan vs 31 Mar; Winter 15 Jul vs 30 Sep — conflicts.",
         "tuition": "€1,500 per semester for most non-EU students",
         "semesterFee": "Administrative and student-services fees apply",
-        "applicationRoute": "KIT application portal (no uni-assist stated)",
+        "applicationRoute": "KIT application portal; non-EU applicants are referred to the International Students Office FAQ — no uni-assist step stated",
         "applicationPortal": "KIT application portal",
         "language": "English proof required",
         "academicRequirements": "CS: GRE/GATE required for non-Lisbon bachelors (V151, Q164, AW4); only nine specialisations fully English. CDS: English B2 (TOEFL 90 / IELTS 6.5); tuition €1,500 + €184",
@@ -1370,7 +1375,7 @@
         "applicationWindow": "Annual window open — checked 2026-12-05 on central pages: non-EU Summer '27 deadline 15 Jan 2027 (some programmes 15 Mar); Winter '27/28 May–15 Jul 2027. Programme-specific mapping inferred.",
         "tuition": "€0 tuition",
         "semesterFee": "€369.50 for Winter 2026/27",
-        "applicationRoute": "Central online application (studienbewerbung.uni-muenster.de)",
+        "applicationRoute": "Direct via the central online application portal for all master's programmes — no uni-assist named",
         "applicationPortal": "Münster online application",
         "language": "English",
         "academicRequirements": "Information Systems taught fully in English; semester fee €370.86 (SS27)",
@@ -1462,7 +1467,8 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.5110159,
@@ -1566,7 +1572,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 49.7803,
@@ -1743,7 +1750,8 @@
         "Annual window open",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 54.3309,
@@ -1861,7 +1869,7 @@
         "applicationWindow": "Annual window open — checked 2026-12-05 on official pages (recurring dates): INFOTECH and Computer Science Summer '27 15 May–15 Jul 2026 (closed); Winter '27/28 15 Nov 2026–15 Jan 2027 (open now). Computational Linguistics Summer '27 1 Dec 2026–15 Jan 2027 (open now); Winter 15 May–15 Jul 2027.",
         "tuition": "€1,500 per semester for most non-EU students",
         "semesterFee": "Administrative and student-services fees apply",
-        "applicationRoute": "Direct via C@MPUS with programme supplementary form",
+        "applicationRoute": "Direct via C@MPUS with programme supplementary form; official international page: 'Non-EU citizens also apply using … C@MPUS' — no uni-assist",
         "applicationPortal": "C@MPUS",
         "language": "English for INFOTECH; programme-specific proof required",
         "academicRequirements": "INFOTECH ≥70% CGPA (anabin H+); CS ≥6 semesters CS; TOEFL 95 / IELTS 7.0 (English-taught bachelor not accepted as proof for INFOTECH); APS CN/MN/VN/IN; tuition €1,500 + €184",
@@ -1940,7 +1948,8 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 50.806,
@@ -2136,7 +2145,7 @@
         "applicationWindow": "Closed for summer — checked 2026-12-05 on the SIC application guide: Summer '27 deadline 15 Nov 2026 (closed); Winter '27/28 deadline 15 May 2027.",
         "tuition": "€0 tuition",
         "semesterFee": "€412.30 for Winter 2026/27",
-        "applicationRoute": "Department portal apply.cs.uni-saarland.de with two recommender forms",
+        "applicationRoute": "Direct: CS department online application system apply.cs.uni-saarland.de with two recommender forms — no uni-assist",
         "applicationPortal": "apply.cs.uni-saarland.de",
         "language": "English; C1",
         "academicRequirements": "CGPA ≥75% or 3.0/4 and top 10%; IELTS 7.0 / TOEFL 95 (MOI not accepted); GRE or GATE required for non-EHEA degrees; APS CN/IN/VN",
@@ -2223,7 +2232,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.3765329,
@@ -2411,7 +2421,8 @@
       "tags": [
         "Annual dates",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.037,
@@ -2529,7 +2540,7 @@
         "applicationWindow": "Annual dates — checked 2026-12-05 on official pages: AI & Intelligent Systems beginners winter only, 1 Feb–15 Mar 2027 (advanced-semester summer entry currently closed). Digital Media winter only, 1 Apr–31 May 2027.",
         "tuition": "€0 tuition",
         "semesterFee": "€443.40 for Winter 2026/27 including semester ticket (the earlier €425.40 was the Summer 2026 figure)",
-        "applicationRoute": "Direct via moin.uni-bremen.de; no external credential pre-check stated",
+        "applicationRoute": "Direct via moin.uni-bremen.de — international master's applicants apply directly to the University (non-EU page, partly summarised)",
         "applicationPortal": "moin.uni-bremen.de",
         "language": "English B2 at application, C1 by the stated later deadline. Latest fetched certificate table maps IELTS 7.0–8.0 to C1 but expressly labels winter 2026/27; recheck the 2027 table.",
         "academicRequirements": "Digital Media: ≥150 ECTS, C1 (TOEFL 95 / IELTS 7), video portfolio; APS IN/MN/CN/VN; semester contribution €443.40 (WS26/27), €423.40 (SS27)",
@@ -2612,7 +2623,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 48.998,
@@ -2712,7 +2724,8 @@
       "tags": [
         "Annual dates",
         "Funding needed",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 48.4227,
@@ -2822,7 +2835,7 @@
         "applicationWindow": "Annual dates — checked 2026-12-05 on the programme page: summer entry (29 Nov–15 Jan) is only for applicants without a visa requirement, so not for Bangladeshi nationals. Winter '27/28 visa-required window 18 Mar–15 Apr 2027.",
         "tuition": "€1,500 per semester for non-EU students",
         "semesterFee": "€209 plus €1,500 non-EU tuition",
-        "applicationRoute": "Direct via ZEuS",
+        "applicationRoute": "Direct online application with uploads in ZEuS — no uni-assist named",
         "applicationPortal": "ZEuS",
         "language": "Entirely English",
         "academicRequirements": "Grade 3.0 or better; GRE/GMAT mandatory for non-Lisbon degrees (Bangladesh); TOEFL 90 / IELTS 6; APS IN/CN/VN; tuition €1,500 + €209",
@@ -2897,7 +2910,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 54.0755,
@@ -2987,7 +3001,8 @@
         "Annual window open",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.4914844,
@@ -3080,7 +3095,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.3936679,
@@ -3261,7 +3277,8 @@
         "Annual window open",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 49.9281,
@@ -3369,7 +3386,7 @@
         "applicationWindow": "Closed for summer — checked 2026-12-05 on official pages: Summer '27 15 Oct–15 Nov 2026 (closed); Winter '27/28 1 Apr–15 May 2027. Same windows for Business Informatics.",
         "tuition": "€1,500 per semester for non-EU students",
         "semesterFee": "€194 plus €1,500 non-EU tuition",
-        "applicationRoute": "Direct University of Mannheim online application",
+        "applicationRoute": "Direct University of Mannheim online application; no uni-assist step stated on readable pages",
         "applicationPortal": "Mannheim online application",
         "language": "English",
         "academicRequirements": "DS: grade 2.5 or better, ≥70 ECTS informatics/maths/statistics, GRE Q162/V151 for non-exempt applicants; tuition €1,500 + €194",
@@ -3530,7 +3547,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.1396,
@@ -3623,7 +3641,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 53.8355,
@@ -3720,7 +3739,8 @@
         "Annual window open",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.312,
@@ -3837,7 +3857,7 @@
         "applicationWindow": "Annual window open — checked 2026-12-05 on official pages (recurring dates, no year printed): Data Science Summer '27 deadline 1 Mar 2027 (non-EU advised to apply by 1 Nov 2026, already passed); Winter '27/28 deadline 1 Sep 2027 (non-EU advised by 1 May 2027). Software Engineering (Elite): page still says 'application for 2026 is closed'; 2027 dates unpublished.",
         "tuition": "€0 tuition",
         "semesterFee": "€181.95 for Winter 2026/27",
-        "applicationRoute": "Direct via VIBS online portal (uploads with the application); faculty says its M.Sc. programmes need no external credential pre-check (central page: only 'if required')",
+        "applicationRoute": "Direct via VIBS online portal; no uni-assist VPD for its M.Sc. programmes per the faculty (central rule: a VPD only if the chosen programme requires one)",
         "applicationPortal": "VIBS",
         "language": "English-completable",
         "academicRequirements": "Data Science: English B2; minimum credits per area (linear algebra 5, multivariate analysis 5, programming 4+4, algorithms/numerics 5, discrete structures/databases 5, data science/ML 4); APS only CN/IN/VN; no tuition",
@@ -3916,7 +3936,8 @@
       "tags": [
         "Open now",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.245,
@@ -4025,7 +4046,7 @@
         "applicationWindow": "Annual dates — checked 2026-12-05 on official pages: Web Engineering winter deadline 15 Jul 2027 (restricted-programme foreign window 1 Apr–15 Jul 2027). The general foreign-applicant summer window 1 Oct 2026–15 Jan 2027 is open, but a summer start for this programme is not confirmed.",
         "tuition": "€0 tuition",
         "semesterFee": "€341.40 for Winter 2026/27",
-        "applicationRoute": "EduApplication pilot procedure (direct)",
+        "applicationRoute": "Direct via the EduApplication portal (pilot programmes incl. Web Engineering) — a separate portal, not uni-assist; other TU Chemnitz masters use uni-assist",
         "applicationPortal": "EduApplication",
         "language": "Completely English",
         "academicRequirements": "Web Engineering fully English: IELTS 5.5 / TOEFL 72; APS CN/VN/IN. Automotive Software Engineering is taught in German and English (not fully English)",
@@ -4108,7 +4129,8 @@
       "tags": [
         "Window unverified",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 53.1472,
@@ -4282,7 +4304,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.708,
@@ -4454,7 +4477,8 @@
         "Annual dates",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.285,
@@ -4546,7 +4570,8 @@
       "tags": [
         "Annual dates",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 53.2287819,
@@ -4642,7 +4667,8 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.7672,
@@ -4758,7 +4784,7 @@
         "applicationWindow": "Open now — checked 2026-12-05 on the programme page: Summer '27 window 1 May–31 Aug 2026 (closed); Winter '27/28 1 Nov 2026–28 Feb 2027 (open now, 'currently accepting applications'); Summer '28 1 May–31 Aug 2027.",
         "tuition": "EUR 17,600 total, paid in four EUR 4,400 semester instalments, plus contributions.",
         "semesterFee": "€375.30 for Winter 2026/27",
-        "applicationRoute": "Direct online application form (no uni-assist stated)",
+        "applicationRoute": "Direct MPMD online application form (programme page); no uni-assist for this programme, although HTW routes non-EU applicants to its other masters through it",
         "applicationPortal": "MPMD online form",
         "language": "English; accepted proof required",
         "academicRequirements": "≥180 ECTS bachelor, ≥1 year post-bachelor work experience, English proof (C1 ranks highest: IELTS 7.0/TOEFL 95), APS CN/VN/IN; tuition €17,600 (€4,400 × 4); semester fee €375.30",
@@ -4825,7 +4851,8 @@
       "tags": [
         "Annual dates",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.484,
@@ -4921,7 +4948,8 @@
       "tags": [
         "Annual dates",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 52.544,
@@ -5014,7 +5042,8 @@
       "tags": [
         "Annual dates",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 50.129,
@@ -5125,7 +5154,8 @@
       "tags": [
         "Annual dates",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 50.916,
@@ -5223,7 +5253,8 @@
         "Closed for summer",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 50.9214289,
@@ -5319,7 +5350,8 @@
       "tags": [
         "Window unverified",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.329,
@@ -5416,7 +5448,8 @@
       "tags": [
         "Annual window open",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "Summer ’27"
       ],
       "location": {
         "lat": 53.4635028,
@@ -5537,7 +5570,8 @@
         "Annual window open",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 53.5571248,
@@ -5639,7 +5673,8 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 51.4937499,
@@ -5768,7 +5803,7 @@
         "applicationWindow": "Annual window open — checked 2026-12-05 on official pages (no year printed): Summer '27 regular deadline 31 Aug 2026 (closed), additional deadline 15 Jan 2027 only if places remain; Winter '27/28 regular deadline 28 Feb 2027, additional 15 Jul 2027.",
         "tuition": "€1,500 per semester for non-EU students (Baden-Württemberg international tuition)",
         "semesterFee": "€180.50 per semester on the programme page (a June 2024 figure); DAAD gives about €190 — confirm the current amount",
-        "applicationRoute": "Direct electronic application to the programme (no uni-assist stated)",
+        "applicationRoute": "Direct on the HFT application portal (no uni-assist); foreign degrees need certificate recognition by Studienkolleg Konstanz",
         "applicationPortal": "Programme application (softecinfo@hft-stuttgart.de)",
         "language": "100% English ('All courses are conducted in English'); IELTS 6.5 or TOEFL is strictly required of all non-native speakers; no German requirement (DAAD: no minimum language level)",
         "academicRequirements": "≥210 ECTS above-average CS degree; IELTS 6.5 / TOEFL iBT 85; two recommendation letters; tuition €1,500; semester fee ~€190",
@@ -5933,7 +5968,8 @@
       "tags": [
         "Window unverified",
         "Tuition-free",
-        "Winter ’27"
+        "Winter ’27",
+        "uni-assist"
       ],
       "location": {
         "lat": 50.5706393,

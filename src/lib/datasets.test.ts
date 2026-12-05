@@ -130,16 +130,23 @@ describe("filterDatasetRows", () => {
     expect(ids(filterDatasetRows(universities, { query: "munich", facets: {} }))).toEqual(["tum", "lmu"]);
   });
   it("filters by the city facet", () => {
-    expect(ids(filterDatasetRows(universities, { query: "", facets: { city: "Munich" } }))).toEqual(["tum", "lmu"]);
+    expect(ids(filterDatasetRows(universities, { query: "", facets: { city: ["Munich"] } }))).toEqual(["tum", "lmu"]);
   });
   it("filters by the tags facet (membership in tags)", () => {
-    expect(ids(filterDatasetRows(universities, { query: "", facets: { tags: "Summer ’27" } }))).toEqual(["tum", "rwth"]);
+    expect(ids(filterDatasetRows(universities, { query: "", facets: { tags: ["Summer ’27"] } }))).toEqual(["tum", "rwth"]);
   });
   it("ANDs query and facets together", () => {
-    expect(ids(filterDatasetRows(universities, { query: "", facets: { city: "Munich", tags: "Summer ’27" } }))).toEqual(["tum"]);
+    expect(ids(filterDatasetRows(universities, { query: "", facets: { city: ["Munich"], tags: ["Summer ’27"] } }))).toEqual(["tum"]);
   });
   it("treats an empty facet value as no constraint", () => {
-    expect(ids(filterDatasetRows(universities, { query: "", facets: { city: "" } }))).toEqual(["tum", "lmu", "rwth"]);
+    expect(ids(filterDatasetRows(universities, { query: "", facets: { city: undefined } }))).toEqual(["tum", "lmu", "rwth"]);
+  });
+  it("shows nothing for a facet whose every value is deselected", () => {
+    expect(filterDatasetRows(universities, { query: "", facets: { city: [] } })).toEqual([]);
+  });
+  it("ORs multiple selected values within one facet", () => {
+    expect(ids(filterDatasetRows(universities, { query: "", facets: { city: ["Munich", "Aachen"] } }))).toEqual(["tum", "lmu", "rwth"]);
+    expect(ids(filterDatasetRows(universities, { query: "", facets: { tags: ["No CS intake ’27", "Winter ’27"] } }))).toEqual(["lmu", "rwth"]);
   });
   it("returns [] when nothing matches", () => {
     expect(filterDatasetRows(universities, { query: "zzz", facets: {} })).toEqual([]);

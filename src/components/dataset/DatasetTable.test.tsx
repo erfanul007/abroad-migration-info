@@ -251,19 +251,38 @@ describe("DatasetTable", () => {
   it("renders a search box, two facets, and the match count for universities", () => {
     render(<DatasetTable dataset={uni} />);
     expect(screen.getByPlaceholderText("Search universities…")).toBeInTheDocument();
-    // City + Tags facets both have >= 2 distinct values → two Select comboboxes
-    expect(screen.getAllByRole("combobox")).toHaveLength(2);
-    expect(screen.getByText("All tags")).toBeInTheDocument();
+    // City + Tags facets both have >= 2 distinct values → two multi-select triggers
+    expect(screen.getByRole("button", { name: /All cities/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /All tags/ })).toBeInTheDocument();
     expect(screen.getByText("3 of 3")).toBeInTheDocument();
   });
 
-  it("filters rows live by the search box (name or city) and updates the count", () => {
+  it("starts with every value ticked and Select all toggling the whole facet", () => {
     render(<DatasetTable dataset={uni} />);
-    fireEvent.change(screen.getByPlaceholderText("Search universities…"), { target: { value: "aachen" } });
-    expect(screen.getByText("RWTH Aachen University")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /All tags/ }));
+    const all = screen.getByRole("checkbox", { name: "Select all" });
+    expect(all).toBeChecked();
+    expect(screen.getByRole("checkbox", { name: "Winter ’27" })).toBeChecked();
+    fireEvent.click(all);
+    expect(screen.getByText("0 of 3")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /No tags/ })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("checkbox", { name: "Select all" }));
+    expect(screen.getByText("3 of 3")).toBeInTheDocument();
+  });
+
+  it("unions several ticked values within a facet and marks Select all as partial", () => {
+    render(<DatasetTable dataset={uni} />);
+    fireEvent.click(screen.getByRole("button", { name: /All tags/ }));
+    fireEvent.click(screen.getByRole("checkbox", { name: "Select all" }));
+    fireEvent.click(screen.getByRole("checkbox", { name: "No CS intake ’27" }));
+    fireEvent.click(screen.getByRole("checkbox", { name: "Winter ’27" }));
+    expect(screen.getByText("2 of 3")).toBeInTheDocument();
     expect(screen.queryByText("Technical University of Munich")).not.toBeInTheDocument();
-    expect(screen.queryByText("University of Munich (LMU)")).not.toBeInTheDocument();
-    expect(screen.getByText("1 of 3")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /2 tags/ })).toBeInTheDocument();
+    expect((screen.getByRole("checkbox", { name: "Select all" }) as HTMLInputElement).indeterminate).toBe(true);
+    fireEvent.click(screen.getByRole("checkbox", { name: "Summer ’27" }));
+    expect(screen.getByText("3 of 3")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /All tags/ })).toBeInTheDocument();
   });
 
   it("shows an empty state and a Clear control when nothing matches", () => {
@@ -281,7 +300,7 @@ describe("DatasetTable", () => {
   it("gives a cities dataset the search box only (no facets)", () => {
     render(<DatasetTable dataset={ds} />);
     expect(screen.getByPlaceholderText("Search cities…")).toBeInTheDocument();
-    expect(screen.queryAllByRole("combobox")).toHaveLength(0);
+    expect(screen.queryByRole("button", { name: /All / })).not.toBeInTheDocument();
   });
 
   it("uses ownership, open, summer, winter, and no-intake colour semantics", () => {

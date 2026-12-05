@@ -65,7 +65,9 @@ export interface DatasetFacet {
 /** Active filter state: free-text query plus a selected value per facet ("" = all). */
 export interface DatasetFilter {
   query: string;
-  facets: Record<string, string>;
+  /** Ticked values per facet id. Missing/undefined = every value ticked (no constraint);
+   *  an array = only rows carrying at least one of those values (union); [] = nothing. */
+  facets: Record<string, string[] | undefined>;
 }
 
 /** The city segment of a "City, State" sublabel (before the first comma), trimmed. */
@@ -100,20 +102,20 @@ export function deriveFacets(dataset: ComparativeDataset): DatasetFacet[] {
 }
 
 /** Rows passing the query (case-insensitive substring over label + sublabel) AND every
- *  active facet (selected value must be one of the row's values for that facet). */
+ *  active facet (the row must carry at least one of that facet's selected values). */
 export function filterDatasetRows(dataset: ComparativeDataset, filter: DatasetFilter): DatasetRow[] {
   const q = filter.query.trim().toLowerCase();
   const facets = deriveFacets(dataset);
   const active = facets
-    .map((facet) => ({ facet, selected: filter.facets[facet.id] ?? "" }))
-    .filter((a) => a.selected !== "");
+    .map((facet) => ({ facet, selected: filter.facets[facet.id] }))
+    .filter((a): a is { facet: DatasetFacet; selected: string[] } => a.selected !== undefined);
 
   return dataset.rows.filter((row) => {
     if (q) {
       const haystack = `${row.label} ${row.sublabel ?? ""}`.toLowerCase();
       if (!haystack.includes(q)) return false;
     }
-    return active.every(({ facet, selected }) => facet.getValues(row).includes(selected));
+    return active.every(({ facet, selected }) => facet.getValues(row).some((v) => selected.includes(v)));
   });
 }
 
