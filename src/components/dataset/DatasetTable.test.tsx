@@ -285,6 +285,46 @@ describe("DatasetTable", () => {
     expect(screen.getByRole("button", { name: /All tags/ })).toBeInTheDocument();
   });
 
+  it("switches the tags facet between any and all matching", () => {
+    const both = { ...uni, rows: [...uni.rows, { id: "both", label: "Both University", sublabel: "Munich, Bavaria", tags: ["Summer ’27", "Winter ’27"], values: { overallRank: 9 } }] };
+    render(<DatasetTable dataset={both} />);
+    fireEvent.click(screen.getByRole("button", { name: /All tags/ }));
+    fireEvent.click(screen.getByRole("checkbox", { name: "Select all" }));
+    fireEvent.click(screen.getByRole("checkbox", { name: "Summer ’27" }));
+    fireEvent.click(screen.getByRole("checkbox", { name: "Winter ’27" }));
+    expect(screen.getByText("3 of 4")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Match all" }));
+    expect(screen.getByRole("button", { name: "Match all" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByText("1 of 4")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /2 tags · all/ })).toBeInTheDocument();
+  });
+
+  it("explains a tag through an info icon beside it", async () => {
+    const tagged = { ...uni, rows: [...uni.rows, { id: "o", label: "Open University", sublabel: "Berlin", tags: ["Open now", "uni-assist"], values: { overallRank: 7 } }] };
+    render(<DatasetTable dataset={tagged} />);
+    fireEvent.click(screen.getByRole("button", { name: /All tags/ }));
+    const info = screen.getByRole("button", { name: "About uni-assist" });
+    fireEvent.focus(info);
+    expect((await screen.findAllByText(/VPD pre-check certificate/)).length).toBeGreaterThan(0);
+    // ticking still works independently of the info icon
+    expect(screen.getByRole("checkbox", { name: "uni-assist" })).toBeChecked();
+  });
+
+  it("shows official city facts from an info icon beside each city", async () => {
+    render(<DatasetTable dataset={uni} />);
+    fireEvent.click(screen.getByRole("button", { name: /All cities/ }));
+    fireEvent.focus(screen.getByRole("button", { name: "About Munich" }));
+    expect((await screen.findAllByText(/1,505,036/)).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/310\.7 km²/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Destatis/).length).toBeGreaterThan(0);
+  });
+
+  it("offers no match switch for cities", () => {
+    render(<DatasetTable dataset={uni} />);
+    fireEvent.click(screen.getByRole("button", { name: /All cities/ }));
+    expect(screen.queryByRole("button", { name: "Match all" })).not.toBeInTheDocument();
+  });
+
   it("shows an empty state and a Clear control when nothing matches", () => {
     render(<DatasetTable dataset={uni} />);
     const search = screen.getByPlaceholderText("Search universities…");
@@ -303,39 +343,32 @@ describe("DatasetTable", () => {
     expect(screen.queryByRole("button", { name: /All / })).not.toBeInTheDocument();
   });
 
-  it("uses ownership, open, summer, winter, and no-intake colour semantics", () => {
+  it("colours status, tuition, summer and route chips by meaning", () => {
     const universities: ComparativeDataset = {
       kind: "universities",
       countryId: "germany",
       title: "Universities",
       scale: "rank",
-      lastReviewed: "2026-07-14",
+      lastReviewed: "2026-12-05",
       columns: [{ id: "overallRank", label: "Global", kind: "rank", betterWhen: "low" }],
       rows: [{
         id: "status",
         label: "Status University",
-        tags: [
-          "Public", "Private", "Summer ’27 open", "Winter ’26 open", "Winter ’27 open",
-          "Summer ’27", "Winter ’27", "No CS intake ’27",
-          "Annual window open", "Funding needed", "Funding unverified", "Tuition-free",
-        ],
+        tags: ["Open now", "Opens Feb ’27", "Closed now", "Dates unverified", "Tuition-free", "Tuition fee", "Tuition unclear", "Summer ’27", "uni-assist"],
         values: { overallRank: 100 },
       }],
     };
 
     render(<DatasetTable dataset={universities} />);
 
-    expect(screen.getByText("Annual window open")).toHaveClass("bg-amber-500/15", "text-amber-800");
-    expect(screen.getByText("Funding unverified")).toHaveClass("bg-amber-500/15", "text-amber-800");
-    expect(screen.getByText("Funding needed")).toHaveClass("bg-rose-500/15", "text-rose-800");
-    expect(screen.getByText("Tuition-free")).toHaveClass("bg-emerald-500/10", "text-emerald-800");
-    expect(screen.getByText("Public")).toHaveClass("bg-sky-500/10", "text-sky-700");
-    expect(screen.getByText("Private")).toHaveClass("bg-violet-500/10", "text-violet-700");
-    expect(screen.getByText("Summer ’27 open")).toHaveClass("bg-emerald-500/15", "text-emerald-800");
-    expect(screen.getByText("Winter ’26 open")).toHaveClass("bg-emerald-500/15", "text-emerald-800");
-    expect(screen.getByText("Winter ’27 open")).toHaveClass("bg-emerald-500/15", "text-emerald-800");
-    expect(screen.getByText("Summer ’27")).toHaveClass("bg-teal-500/10", "text-teal-700");
-    expect(screen.getByText("Winter ’27")).toHaveClass("bg-amber-500/15", "text-amber-800");
-    expect(screen.getByText("No CS intake ’27")).toHaveClass("bg-rose-500/15", "text-rose-800");
+    expect(screen.getByText("Open now")).toHaveClass("bg-emerald-500/15");
+    expect(screen.getByText("Tuition-free")).toHaveClass("bg-emerald-500/15");
+    expect(screen.getByText("Opens Feb ’27")).toHaveClass("bg-sky-500/15");
+    expect(screen.getByText("Closed now")).toHaveClass("bg-rose-500/15");
+    expect(screen.getByText("Tuition fee")).toHaveClass("bg-rose-500/15");
+    expect(screen.getByText("Dates unverified")).toHaveClass("bg-amber-500/15");
+    expect(screen.getByText("Tuition unclear")).toHaveClass("bg-amber-500/15");
+    expect(screen.getByText("Summer ’27")).toHaveClass("bg-teal-500/10");
+    expect(screen.getByText("uni-assist")).toHaveClass("bg-violet-500/10");
   });
 });

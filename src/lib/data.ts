@@ -1,5 +1,5 @@
-import type { Category, ComparativeDataset, Country, Profile, ScoredCountry } from "@/types";
-import { validateCategories, validateCountry, validateDataset, validateProfile } from "@/lib/schema";
+import type { Category, CityFact, ComparativeDataset, Country, Profile, ScoredCountry } from "@/types";
+import { cityFactsSchema, validateCategories, validateCountry, validateDataset, validateProfile } from "@/lib/schema";
 import { rankCountries } from "@/lib/scoring";
 import categoriesJson from "@/data/categories.json";
 import profileJson from "@/data/profile.json";
@@ -58,3 +58,18 @@ export function getDatasets(iso: string): CountryDatasetBundle {
   const id = country?.id ?? iso.toLowerCase();
   return datasetsByCountry.get(id) ?? {};
 }
+
+// Official per-city facts for the university city filter, one file per country.
+const cityFactModules = import.meta.glob<{ default: unknown }>("@/data/city-facts/*.json", { eager: true });
+const cityFactsByCountry = new Map(
+  Object.values(cityFactModules).map((m) => {
+    const parsed = cityFactsSchema.parse(m.default);
+    return [parsed.countryId, parsed.cities] as const;
+  }),
+);
+
+/** Official facts for every university city of a country (empty when none recorded). */
+export function getCityFacts(countryId: string): CityFact[] {
+  return cityFactsByCountry.get(countryId) ?? [];
+}
+

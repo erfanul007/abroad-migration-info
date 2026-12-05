@@ -60,14 +60,20 @@ export interface DatasetFacet {
   label: string;
   options: string[];
   getValues: (row: DatasetRow) => string[];
+  /** Whether the facet may require every ticked value (intersection) instead of any (union). */
+  allowAll?: boolean;
 }
 
-/** Active filter state: free-text query plus a selected value per facet ("" = all). */
+export type FacetMode = "any" | "all";
+
+/** Active filter state: free-text query, ticked values per facet, and an optional match mode. */
 export interface DatasetFilter {
   query: string;
   /** Ticked values per facet id. Missing/undefined = every value ticked (no constraint);
    *  an array = only rows carrying at least one of those values (union); [] = nothing. */
   facets: Record<string, string[] | undefined>;
+  /** Per-facet match mode; "any" (union) unless an allowAll facet is set to "all". */
+  modes?: Record<string, FacetMode>;
 }
 
 /** The city segment of a "City, State" sublabel (before the first comma), trimmed. */
@@ -91,13 +97,24 @@ function distinct(values: string[]): string[] {
 
 /** Facets available for a dataset, each with >= 2 distinct option values.
  *  City derives from the sublabel; Tags includes ownership and admission row tags. */
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const OPENS = /^Opens (\w{3}) ’(\d{2})$/;
+
+/** Alphabetical (en-GB), except "Opens <Mon ’YY>" chips, which sort chronologically among themselves. */
+function compareOptions(a: string, b: string): number {
+  const ma = OPENS.exec(a);
+  const mb = OPENS.exec(b);
+  if (ma && mb) return Number(ma[2]) - Number(mb[2]) || MONTHS.indexOf(ma[1]) - MONTHS.indexOf(mb[1]);
+  return a.localeCompare(b, "en-GB", { sensitivity: "base" });
+}
+
 export function deriveFacets(dataset: ComparativeDataset): DatasetFacet[] {
   const candidates: DatasetFacet[] = [
     { id: "city", label: "City", options: [], getValues: (r) => (cityOf(r) ? [cityOf(r)] : []) },
-    { id: "tags", label: "Tags", options: [], getValues: (r) => r.tags ?? [] },
+    { id: "tags", label: "Tags", options: [], getValues: (r) => r.tags ?? [], allowAll: true },
   ];
   return candidates
-    .map((facet) => ({ ...facet, options: distinct(dataset.rows.flatMap(facet.getValues)) }))
+    .map((facet) => ({ ...facet, options: distinct(dataset.rows.flatMap(facet.getValues)).sort(compareOptions) }))
     .filter((facet) => facet.options.length >= 2);
 }
 
@@ -115,7 +132,12 @@ export function filterDatasetRows(dataset: ComparativeDataset, filter: DatasetFi
       const haystack = `${row.label} ${row.sublabel ?? ""}`.toLowerCase();
       if (!haystack.includes(q)) return false;
     }
-    return active.every(({ facet, selected }) => facet.getValues(row).some((v) => selected.includes(v)));
+    return active.every(({ facet, selected }) => {
+      const values = facet.getValues(row);
+      return facet.allowAll && filter.modes?.[facet.id] === "all"
+        ? selected.every((v) => values.includes(v))
+        : values.some((v) => selected.includes(v));
+    });
   });
 }
 

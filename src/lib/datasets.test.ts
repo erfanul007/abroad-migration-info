@@ -89,14 +89,24 @@ const universities: ComparativeDataset = {
 };
 
 describe("deriveFacets", () => {
-  it("derives a City facet from sublabel (segment before first comma), distinct in first-appearance order", () => {
+  it("derives a City facet from sublabel (segment before first comma), distinct and alphabetical", () => {
     const city = deriveFacets(universities).find((f) => f.id === "city");
-    expect(city?.options).toEqual(["Munich", "Aachen"]);
+    expect(city?.options).toEqual(["Aachen", "Munich"]);
   });
-  it("derives a Tags facet from tags, distinct in first-appearance order", () => {
+  it("derives a Tags facet from tags, distinct and alphabetical", () => {
     const tags = deriveFacets(universities).find((f) => f.id === "tags");
     expect(tags?.label).toBe("Tags");
-    expect(tags?.options).toEqual(["Summer ’27", "No CS intake ’27", "Winter ’27"]);
+    expect(tags?.options).toEqual(["No CS intake ’27", "Summer ’27", "Winter ’27"]);
+  });
+  it("orders 'Opens' tags chronologically within the alphabetical list", () => {
+    const ds = { ...universities, rows: [
+      { id: "a", label: "A", tags: ["Opens Apr ’27", "Tuition-free"], values: {} },
+      { id: "b", label: "B", tags: ["Opens Dec ’26", "Closed now"], values: {} },
+      { id: "c", label: "C", tags: ["Opens Feb ’27", "Open now"], values: {} },
+    ] };
+    expect(deriveFacets(ds).find((f) => f.id === "tags")?.options).toEqual([
+      "Closed now", "Open now", "Opens Dec ’26", "Opens Feb ’27", "Opens Apr ’27", "Tuition-free",
+    ]);
   });
   it("getValues returns the row's city and tags", () => {
     const facets = deriveFacets(universities);
@@ -143,6 +153,19 @@ describe("filterDatasetRows", () => {
   });
   it("shows nothing for a facet whose every value is deselected", () => {
     expect(filterDatasetRows(universities, { query: "", facets: { city: [] } })).toEqual([]);
+  });
+  it("ANDs ticked tags when the tags facet is in 'all' mode", () => {
+    const rows = { ...universities, rows: [
+      ...universities.rows,
+      { id: "both", label: "Both University", sublabel: "Munich, Bavaria", tags: ["Summer ’27", "Winter ’27"], values: { overallRank: 9 } },
+    ] };
+    expect(ids(filterDatasetRows(rows, { query: "", facets: { tags: ["Summer ’27", "Winter ’27"] }, modes: { tags: "all" } }))).toEqual(["rwth", "both"]);
+    expect(ids(filterDatasetRows(rows, { query: "", facets: { tags: ["Summer ’27", "Winter ’27"] }, modes: { tags: "any" } }))).toEqual(["tum", "rwth", "both"]);
+  });
+  it("only offers the all-mode on the tags facet", () => {
+    const facets = deriveFacets(universities);
+    expect(facets.find((f) => f.id === "tags")?.allowAll).toBe(true);
+    expect(facets.find((f) => f.id === "city")?.allowAll).toBeFalsy();
   });
   it("ORs multiple selected values within one facet", () => {
     expect(ids(filterDatasetRows(universities, { query: "", facets: { city: ["Munich", "Aachen"] } }))).toEqual(["tum", "lmu", "rwth"]);

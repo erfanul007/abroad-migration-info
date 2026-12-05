@@ -20,6 +20,7 @@ export type {
   DatasetColumn,
   DatasetRow,
   ComparativeDataset,
+  CityFact,
 } from "@/lib/schema";
 
 import type { Category, CategoryScore, Country } from "@/lib/schema";

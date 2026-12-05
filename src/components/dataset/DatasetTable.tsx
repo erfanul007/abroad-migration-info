@@ -1,4 +1,4 @@
-import { Fragment, useMemo, useState } from "react";
+import { Fragment, useMemo, useState, type ReactNode } from "react";
 import {
   flexRender,
   getCoreRowModel,
@@ -18,22 +18,21 @@ import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { DatasetToolbar } from "@/components/dataset/DatasetToolbar";
 import { deadlineSortKey, formatDeadline, formatNumber } from "@/lib/formatters";
+import { describeTag } from "@/lib/tagInfo";
+import { getCityFacts, getDatasets } from "@/lib/data";
+import { CityInfo } from "@/components/dataset/CityInfo";
 import { bestValue, rowOverall, deriveFacets, filterDatasetRows, type DatasetFilter } from "@/lib/datasets";
 import { cn } from "@/lib/utils";
 
 const num = (v: number) => formatNumber(v, Number.isInteger(v) ? 0 : 1);
 
 const intakeTagClass = (tag: string) => {
-  if (tag === "Annual window open" || tag === "Funding unverified") return "border-amber-500/30 bg-amber-500/15 text-amber-800 dark:text-amber-300";
-  if (tag === "Funding needed" || tag === "Closed for summer") return "border-rose-500/30 bg-rose-500/15 text-rose-800 dark:text-rose-300";
-  if (tag === "Tuition-free") return "border-emerald-500/25 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300";
-  if (tag === "Public") return "border-sky-500/25 bg-sky-500/10 text-sky-700 dark:text-sky-300";
-  if (tag === "Private") return "border-violet-500/25 bg-violet-500/10 text-violet-700 dark:text-violet-300";
-  if (tag === "Open now" || tag.endsWith(" open")) return "border-emerald-500/30 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300";
+  if (tag === "Open now" || tag === "Tuition-free") return "border-emerald-500/30 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300";
   if (tag.startsWith("Opens ")) return "border-sky-500/30 bg-sky-500/15 text-sky-800 dark:text-sky-300";
-  if (tag === "No CS intake ’27") return "border-rose-500/30 bg-rose-500/15 text-rose-800 dark:text-rose-300";
-  if (tag.startsWith("Winter")) return "border-amber-500/30 bg-amber-500/15 text-amber-800 dark:text-amber-300";
+  if (tag === "Closed now" || tag === "Tuition fee") return "border-rose-500/30 bg-rose-500/15 text-rose-800 dark:text-rose-300";
+  if (tag === "Dates unverified" || tag === "Tuition unclear") return "border-amber-500/30 bg-amber-500/15 text-amber-800 dark:text-amber-300";
   if (tag.startsWith("Summer")) return "border-teal-500/25 bg-teal-500/10 text-teal-700 dark:text-teal-300";
+  if (tag === "uni-assist") return "border-violet-500/25 bg-violet-500/10 text-violet-700 dark:text-violet-300";
   return "border-border bg-muted text-muted-foreground";
 };
 
@@ -70,6 +69,22 @@ export function DatasetTable({ dataset }: { dataset: ComparativeDataset }) {
     () => Object.fromEntries(dataset.columns.map((c) => [c.id, bestValue(dataset, c.id)])),
     [dataset],
   );
+
+  const describe = useMemo(() => {
+    const facts = getCityFacts(dataset.countryId);
+    const profiles = new Map((getDatasets(dataset.countryId).cities?.rows ?? []).map((r) => [r.id, r]));
+    return (facetId: string, option: string): ReactNode => {
+      if (facetId === "tags") return describeTag(option);
+      if (facetId !== "city") return null;
+      const found = option.split(" / ").map((name) => facts.find((f) => f.city === name)).filter((f) => f !== undefined);
+      if (found.length === 0) return null;
+      return (
+        <div className="space-y-3">
+          {found.map((fact) => <CityInfo key={fact.city} fact={fact} profile={fact.profileId ? profiles.get(fact.profileId) : undefined} />)}
+        </div>
+      );
+    };
+  }, [dataset.countryId]);
 
   const [filter, setFilter] = useState<DatasetFilter>({ query: "", facets: {} });
   const facets = useMemo(() => deriveFacets(dataset), [dataset]);
@@ -198,6 +213,7 @@ export function DatasetTable({ dataset }: { dataset: ComparativeDataset }) {
         facets={facets}
         filter={filter}
         onFilterChange={setFilter}
+        describe={describe}
         total={dataset.rows.length}
         matched={filteredRows.length}
       />

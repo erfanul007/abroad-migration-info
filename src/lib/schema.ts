@@ -380,3 +380,29 @@ export function validateDataset(data: unknown, knownCountryIds: string[]): strin
   }
   return out;
 }
+
+const sourcedNumber = z.number().nonnegative().nullable();
+
+/** Per-city official facts shown in the city filter's info tooltip. Missing figures are null, never estimated. */
+export const cityFactSchema = z.object({
+  city: z.string(),
+  officialName: z.string(),
+  state: z.string(),
+  population: sourcedNumber,
+  areaKm2: sourcedNumber,
+  densityPerKm2: sourcedNumber,
+  referenceDate: z.iso.date(),
+  itVacancies: sourcedNumber,
+  itVacanciesScope: z.string().nullable(),
+  rentM2: sourcedNumber,
+  rentScope: z.string().nullable(),
+  profileId: z.string().nullable(),
+  sources: z.array(z.object({ title: z.string(), url: z.url() })).min(1),
+});
+
+export const cityFactsSchema = z.object({
+  countryId: z.string(),
+  lastReviewed: z.iso.date(),
+  cities: z.array(cityFactSchema),
+});
+export type CityFact = z.infer<typeof cityFactSchema>;

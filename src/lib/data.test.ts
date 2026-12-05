@@ -144,7 +144,6 @@ describe("supplementary datasets", () => {
       expect(row.detail?.summary, `${id} has a university-specific assessment`).not.toMatch(genericNarrative);
       expect(row.location?.label, `${id} has a resolved programme-campus pin`).not.toMatch(/approximate/i);
       expect(row.detail?.links?.length ?? 0, `${id} has programme, admission, fee and rank evidence`).toBeGreaterThanOrEqual(4);
-      expect(row.tags).toContain("Winter ’27");
       expect(row.tags?.includes("Summer ’27"), `${id} has an intake-accurate summer chip`).toBe(!winterOnlyIds.has(id));
       if (row.tags?.includes("uni-assist")) {
         expect(row.values.applicationFee, `${id} records its foreign-credential application fee`).toBeGreaterThan(0);
@@ -288,51 +287,45 @@ describe("supplementary datasets", () => {
       .map((row) => row.id);
     expect(invalid).toEqual([]);
   });
-  it("classifies researched university intake-tag states", () => {
+  it("uses one clear chip per question: status, tuition, summer start, route", () => {
     const rows = getDatasets("germany").universities?.rows ?? [];
     const idsWith = (tag: string) => rows.filter((row) => row.tags?.includes(tag)).map((row) => row.id).sort();
-    const intakeTags = new Set(["Summer ’27", "Winter ’27"]);
-    // a status chip is a verified portal state on the dataset review date: accepting applications
-    // today, or an officially published opening month. Never both, never a projected month.
+    // status: can she apply today? exactly one per row
     const openingTag = /^Opens (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ’(26|27)$/;
-    const admissionStates = new Set(["Open now", "Annual window open", "Annual dates", "Closed for summer", "Window unverified"]);
-    const fundingStates = new Set(["Tuition-free", "Funding needed", "Funding unverified"]);
-    const isStatus = (tag: string) => admissionStates.has(tag) || openingTag.test(tag);
+    const fixedStatus = new Set(["Open now", "Closed now", "Dates unverified"]);
+    const isStatus = (tag: string) => fixedStatus.has(tag) || openingTag.test(tag);
+    const tuition = new Set(["Tuition-free", "Tuition fee", "Tuition unclear"]);
+    const other = new Set(["Summer ’27", "uni-assist"]);
 
-    const routeTags = new Set(["uni-assist"]);
-    expect(
-      rows.flatMap((row) => row.tags ?? []).filter((tag) => !intakeTags.has(tag) && !isStatus(tag) && !fundingStates.has(tag) && !routeTags.has(tag)),
-    ).toEqual([]);
+    expect(rows.flatMap((row) => row.tags ?? []).filter((tag) => !isStatus(tag) && !tuition.has(tag) && !other.has(tag))).toEqual([]);
+    expect(rows.filter((row) => (row.tags ?? []).filter(isStatus).length !== 1).map((row) => row.id)).toEqual([]);
+    expect(rows.filter((row) => (row.tags ?? []).filter((t) => tuition.has(t)).length !== 1).map((row) => row.id)).toEqual([]);
+
+    // tuition chip agrees with the recorded non-EU tuition
+    for (const row of rows) {
+      const fee = Number(row.values.nonEuTuition ?? 0);
+      if (row.tags?.includes("Tuition-free")) expect(fee, `${row.id} free`).toBe(0);
+      if (row.tags?.includes("Tuition fee")) expect(fee, `${row.id} fee`).toBeGreaterThan(0);
+    }
+    // a Summer ’27 chip means a summer 2027 intake exists for Bangladeshi applicants
+    for (const row of rows) {
+      if (row.values.summerDeadline) expect(row.tags, `${row.id} has a summer deadline`).toContain("Summer ’27");
+    }
     // the uni-assist chip mirrors the documented route: a full uni-assist application or a uni-assist VPD
     const usesUniAssist = (route: string) => /uni-assist/i.test(route) && !/(no|not|without)[^;.]{0,20}uni-assist|uni-assist (not|is not)/i.test(route);
     for (const row of rows) {
       expect(row.tags?.includes("uni-assist"), `${row.id} uni-assist chip matches its route`).toBe(usesUniAssist(String(row.values.applicationRoute ?? "")));
     }
-    // exactly one status chip at most, and it may never contradict itself
-    expect(rows.filter((row) => (row.tags ?? []).filter(isStatus).length > 1).map((row) => row.id)).toEqual([]);
-    // every row states at least one intake
-    expect(rows.filter((row) => !(row.tags ?? []).some((tag) => intakeTags.has(tag))).map((row) => row.id)).toEqual([]);
-    // a status chip must sit on a row whose window text explains it
-    for (const row of rows) {
-      const status = (row.tags ?? []).find(isStatus);
-      if (status === "Open now") {
-        expect(String(row.values.applicationWindow), `${row.id} explains its open state`).toMatch(/Open now/i);
-      }
+    // Open now: a window for an international applicant includes the dataset review date (dated or recurring)
+    for (const row of idsWith("Open now")) {
+      expect(String(rows.find((r) => r.id === row)?.values.applicationWindow), `${row} explains its open state`).toMatch(/open now/i);
     }
-
-    expect(idsWith("Annual window open")).toEqual([
-      "augsburg", "bayreuth", "freiburg", "haw-hamburg", "hft-stuttgart", "kassel", "kiel", "kit", "muenster",
-      "rwth-aachen", "stuttgart", "tu-dortmund", "tuhh",
-    ]);
-    expect(idsWith("Closed for summer")).toContain("th-koeln");
-    expect(idsWith("Funding unverified")).toContain("tum");
-    expect(rows.every((row) => row.tags?.some((tag) => fundingStates.has(tag)))).toBe(true);
-    expect(idsWith("Winter ’27").length).toBeGreaterThan(0);
     expect(idsWith("Open now")).toEqual([
-      "btu-cottbus", "fh-dortmund", "heidelberg", "htw-berlin", "marburg", "rptu-kaiserslautern",
-      "ruhr-bochum", "tu-berlin", "tu-darmstadt", "wuppertal",
+      "augsburg", "bayreuth", "btu-cottbus", "fh-dortmund", "freiburg", "haw-hamburg", "heidelberg", "hft-stuttgart",
+      "htw-berlin", "kassel", "kiel", "kit", "marburg", "muenster", "rptu-kaiserslautern", "ruhr-bochum", "rwth-aachen",
+      "stuttgart", "tu-berlin", "tu-darmstadt", "tu-dortmund", "tuhh", "wuppertal",
     ]);
-    expect(rows.flatMap((row) => row.tags ?? []).some((tag) => tag.includes("upcoming"))).toBe(false);
+    expect(idsWith("Tuition unclear")).toEqual(["tum"]);
   });
   it("targets public universities only, so no row carries an ownership tag", () => {
     const rows = getDatasets("germany").universities?.rows ?? [];

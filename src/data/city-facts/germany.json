@@ -1,0 +1,1362 @@
+{
+  "countryId": "germany",
+  "lastReviewed": "2026-12-05",
+  "cities": [
+    {
+      "city": "Aachen",
+      "officialName": "Aachen, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 263703,
+      "areaKm2": 160.85,
+      "densityPerKm2": 1639,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 79,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Städteregion Aachen, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "aachen",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Städteregion Aachen",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05334-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Augsburg",
+      "officialName": "Augsburg",
+      "state": "Bavaria",
+      "population": 301786,
+      "areaKm2": 146.85,
+      "densityPerKm2": 2055,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 50,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Augsburg, Stadt, November 2026",
+      "rentM2": 13.8,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Augsburg",
+          "url": "https://dserver.bundestag.de/btd/21/062/2106248.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Augsburg, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-09761-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Bayreuth",
+      "officialName": "Bayreuth",
+      "state": "Bavaria",
+      "population": 72919,
+      "areaKm2": 66.89,
+      "densityPerKm2": 1090,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 9 BA-registered IT vacancies (KldB 431–434), Bayreuth, Stadt, November 2026; groups 432, 434 withheld for privacy",
+      "rentM2": 11.62,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Bayreuth",
+          "url": "https://dserver.bundestag.de/btd/21/062/2106248.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Bayreuth, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-09462-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Berlin",
+      "officialName": "Berlin, Stadt",
+      "state": "Berlin",
+      "population": 3700577,
+      "areaKm2": 891.12,
+      "densityPerKm2": 4153,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 768,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Berlin, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "berlin",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Berlin, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-11000-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Bielefeld",
+      "officialName": "Bielefeld, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 331419,
+      "areaKm2": 258.83,
+      "densityPerKm2": 1280,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 63,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Bielefeld, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Bielefeld, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05711-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Bochum",
+      "officialName": "Bochum, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 358880,
+      "areaKm2": 145.66,
+      "densityPerKm2": 2464,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 113,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Bochum, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Bochum, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05911-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Bonn",
+      "officialName": "Bonn, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 323587,
+      "areaKm2": 141.06,
+      "densityPerKm2": 2294,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 239,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Bonn, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Bonn, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05314-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Braunschweig",
+      "officialName": "Braunschweig, Stadt",
+      "state": "Lower Saxony",
+      "population": 252811,
+      "areaKm2": 192.7,
+      "densityPerKm2": 1312,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 82,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Braunschweig, Stadt, November 2026",
+      "rentM2": 10.22,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Braunschweig",
+          "url": "https://dserver.bundestag.de/btd/21/073/2107303.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Braunschweig, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-03101-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Bremen",
+      "officialName": "Bremen, Stadt",
+      "state": "Bremen",
+      "population": 588413,
+      "areaKm2": 326.17,
+      "densityPerKm2": 1804,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 207,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Bremen, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Bremen, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-04011-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Chemnitz",
+      "officialName": "Chemnitz, Stadt",
+      "state": "Saxony",
+      "population": 247252,
+      "areaKm2": 221.03,
+      "densityPerKm2": 1119,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 77,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Chemnitz, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Chemnitz, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-14511-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Cologne",
+      "officialName": "Köln, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 1025523,
+      "areaKm2": 405.02,
+      "densityPerKm2": 2532,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 335,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Köln, Stadt, November 2026",
+      "rentM2": 14.7,
+      "rentScope": "City of Cologne statistics office, median asking rent (net cold) 2025, incl. furnished listings (unfurnished only €14.30)",
+      "profileId": "cologne",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Cologne",
+          "url": "https://www.stadt-koeln.de/mediaasset/content/pdf15/statistik-bauen-und-wohnen/ksn_9_2026_das_mietwohnungsangebot_in_koeln_2025.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Köln, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05315-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Cottbus",
+      "officialName": "Cottbus/Chóśebuz, Stadt",
+      "state": "Brandenburg",
+      "population": 95140,
+      "areaKm2": 165.61,
+      "densityPerKm2": 574,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 13 BA-registered IT vacancies (KldB 431–434), Cottbus, Stadt, November 2026; groups 432 withheld for privacy",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "cottbus",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Cottbus, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-12052-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Darmstadt",
+      "officialName": "Darmstadt, Wissenschaftsstadt",
+      "state": "Hesse",
+      "population": 168253,
+      "areaKm2": 122.07,
+      "densityPerKm2": 1378,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 79,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Darmstadt, Wissenschaftsstadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "darmstadt",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Darmstadt, Wissenschaftsstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-06411-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Dortmund",
+      "officialName": "Dortmund, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 600880,
+      "areaKm2": 280.71,
+      "densityPerKm2": 2141,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 111,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Dortmund, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "dortmund",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Dortmund, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05913-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Dresden",
+      "officialName": "Dresden, Stadt",
+      "state": "Saxony",
+      "population": 562764,
+      "areaKm2": 328.48,
+      "densityPerKm2": 1713,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 277,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Dresden, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "dresden",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Dresden, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-14612-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Düsseldorf",
+      "officialName": "Düsseldorf, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 619444,
+      "areaKm2": 217.41,
+      "densityPerKm2": 2849,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 306,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Düsseldorf, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "duesseldorf",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Düsseldorf, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05111-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Erlangen",
+      "officialName": "Erlangen",
+      "state": "Bavaria",
+      "population": 116450,
+      "areaKm2": 76.96,
+      "densityPerKm2": 1513,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 64,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Erlangen, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Erlangen, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-09562-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Frankfurt am Main",
+      "officialName": "Frankfurt am Main, Stadt",
+      "state": "Hesse",
+      "population": 760656,
+      "areaKm2": 248.31,
+      "densityPerKm2": 3063,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 324,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Frankfurt am Main, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "frankfurt",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Frankfurt am Main, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-06412-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Freiburg",
+      "officialName": "Freiburg im Breisgau, Stadt",
+      "state": "Baden-Württemberg",
+      "population": 238299,
+      "areaKm2": 153.04,
+      "densityPerKm2": 1557,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 67,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Freiburg im Breisgau, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Freiburg im Breisgau, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08311-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Giessen",
+      "officialName": "Gießen, Universitätsstadt",
+      "state": "Hesse",
+      "population": 88544,
+      "areaKm2": 72.61,
+      "densityPerKm2": 1219,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 25,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Gießen, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Gießen",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-06531-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Göttingen",
+      "officialName": "Göttingen, Stadt",
+      "state": "Lower Saxony",
+      "population": 130521,
+      "areaKm2": 117.02,
+      "densityPerKm2": 1115,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 24 BA-registered IT vacancies (KldB 431–434), Göttingen, November 2026; groups 432 withheld for privacy",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Göttingen",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-03159-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Hamburg",
+      "officialName": "Hamburg, Freie und Hansestadt",
+      "state": "Hamburg",
+      "population": 1869473,
+      "areaKm2": 755.09,
+      "densityPerKm2": 2476,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 500,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Hamburg, Freie und Hansestadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "hamburg",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Hamburg, Freie und Hansestadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-02000-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Hannover",
+      "officialName": "Hannover, Landeshauptstadt",
+      "state": "Lower Saxony",
+      "population": 522803,
+      "areaKm2": 204.3,
+      "densityPerKm2": 2559,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 249,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Region Hannover, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "hannover",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Region Hannover",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-03241-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Heidelberg",
+      "officialName": "Heidelberg, Stadt",
+      "state": "Baden-Württemberg",
+      "population": 156092,
+      "areaKm2": 108.83,
+      "densityPerKm2": 1434,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 34,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Heidelberg, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Heidelberg, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08221-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Heilbronn",
+      "officialName": "Heilbronn, Universitätsstadt",
+      "state": "Baden-Württemberg",
+      "population": 132516,
+      "areaKm2": 99.89,
+      "densityPerKm2": 1327,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 13,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Heilbronn, Universitätsstadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Heilbronn, Universitätsstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08121-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Kaiserslautern",
+      "officialName": "Kaiserslautern, Stadt",
+      "state": "Rhineland-Palatinate",
+      "population": 100247,
+      "areaKm2": 139.7,
+      "densityPerKm2": 718,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 21,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Kaiserslautern, kreisfreie Stadt, November 2026",
+      "rentM2": 10.49,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2024, pre-revision series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Kaiserslautern",
+          "url": "https://dserver.bundestag.de/btd/21/017/2101785.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Kaiserslautern, kreisfreie Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-07312-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Karlsruhe",
+      "officialName": "Karlsruhe, Stadt",
+      "state": "Baden-Württemberg",
+      "population": 309247,
+      "areaKm2": 173.42,
+      "densityPerKm2": 1783,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 133,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Karlsruhe, Stadt, November 2026",
+      "rentM2": 12.57,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2024, pre-revision series",
+      "profileId": "karlsruhe",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Karlsruhe",
+          "url": "https://dserver.bundestag.de/btd/21/024/2102478.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Karlsruhe, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08212-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Kassel",
+      "officialName": "Kassel, documenta-Stadt",
+      "state": "Hesse",
+      "population": 196799,
+      "areaKm2": 106.79,
+      "densityPerKm2": 1843,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 84,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Kassel, documenta-Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Kassel, documenta-Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-06611-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Kiel",
+      "officialName": "Kiel, Landeshauptstadt",
+      "state": "Schleswig-Holstein",
+      "population": 251842,
+      "areaKm2": 118.65,
+      "densityPerKm2": 2123,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 87,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Kiel, Landeshauptstadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Kiel, Landeshauptstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-01002-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Konstanz",
+      "officialName": "Konstanz, Universitätsstadt",
+      "state": "Baden-Württemberg",
+      "population": 86691,
+      "areaKm2": 54.09,
+      "densityPerKm2": 1603,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 15 BA-registered IT vacancies (KldB 431–434), Konstanz, November 2026; groups 433, 434 withheld for privacy",
+      "rentM2": 12.52,
+      "rentScope": "BBSR asking rent (net cold), Landkreis Konstanz (whole district), 2024, pre-revision series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Konstanz",
+          "url": "https://dserver.bundestag.de/btd/21/024/2102478.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Konstanz",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08335-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Leipzig",
+      "officialName": "Leipzig, Stadt",
+      "state": "Saxony",
+      "population": 615932,
+      "areaKm2": 297.81,
+      "densityPerKm2": 2068,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 145,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Leipzig, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "leipzig",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Leipzig, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-14713-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Lübeck",
+      "officialName": "Lübeck, Hansestadt",
+      "state": "Schleswig-Holstein",
+      "population": 217061,
+      "areaKm2": 214.19,
+      "densityPerKm2": 1013,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 17 BA-registered IT vacancies (KldB 431–434), Lübeck, Hansestadt, November 2026; groups 434 withheld for privacy",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Lübeck, Hansestadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-01003-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Lüneburg",
+      "officialName": "Lüneburg, Hansestadt",
+      "state": "Lower Saxony",
+      "population": 74502,
+      "areaKm2": 70.5,
+      "densityPerKm2": 1057,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 10 BA-registered IT vacancies (KldB 431–434), Lüneburg, November 2026; groups 431, 432, 434 withheld for privacy",
+      "rentM2": 11.53,
+      "rentScope": "BBSR asking rent (net cold), Landkreis Lüneburg (whole district), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Lüneburg",
+          "url": "https://dserver.bundestag.de/btd/21/073/2107303.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Lüneburg",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-03355-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Magdeburg",
+      "officialName": "Magdeburg, Landeshauptstadt",
+      "state": "Saxony-Anhalt",
+      "population": 244494,
+      "areaKm2": 201.68,
+      "densityPerKm2": 1212,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 33 BA-registered IT vacancies (KldB 431–434), Magdeburg, Landeshauptstadt, November 2026; groups 434 withheld for privacy",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Magdeburg, Landeshauptstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-15003-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Mannheim",
+      "officialName": "Mannheim, Universitätsstadt",
+      "state": "Baden-Württemberg",
+      "population": 319536,
+      "areaKm2": 144.97,
+      "densityPerKm2": 2204,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 106,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Mannheim, Universitätsstadt, November 2026",
+      "rentM2": 11.91,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2024, pre-revision series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Mannheim",
+          "url": "https://dserver.bundestag.de/btd/21/024/2102478.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Mannheim, Universitätsstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08222-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Marburg",
+      "officialName": "Marburg, Universitätsstadt",
+      "state": "Hesse",
+      "population": 73571,
+      "areaKm2": 123.91,
+      "densityPerKm2": 594,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 17 BA-registered IT vacancies (KldB 431–434), Marburg-Biedenkopf, November 2026; groups 432 withheld for privacy",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Marburg-Biedenkopf",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-06534-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Munich",
+      "officialName": "München, Landeshauptstadt",
+      "state": "Bavaria",
+      "population": 1505036,
+      "areaKm2": 310.7,
+      "densityPerKm2": 4844,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 532,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), München, Landeshauptstadt, November 2026",
+      "rentM2": 21.44,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": "munich",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Munich",
+          "url": "https://dserver.bundestag.de/btd/21/062/2106248.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, München, Landeshauptstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-09162-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Münster",
+      "officialName": "Münster, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 306368,
+      "areaKm2": 303.28,
+      "densityPerKm2": 1010,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 116,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Münster, Stadt, November 2026",
+      "rentM2": 13.81,
+      "rentScope": "BBSR asking rent (net cold), 2024, pre-revision series (Bundestag press summary of printed paper 21/1369)",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Official rent source — Münster",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1107070"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Münster, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05515-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Nuremberg",
+      "officialName": "Nürnberg",
+      "state": "Bavaria",
+      "population": 531159,
+      "areaKm2": 186.44,
+      "densityPerKm2": 2849,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 172,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Nürnberg, Stadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": "nuremberg",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Nürnberg, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-09564-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Oldenburg",
+      "officialName": "Oldenburg (Oldb), Stadt",
+      "state": "Lower Saxony",
+      "population": 177055,
+      "areaKm2": 103.09,
+      "densityPerKm2": 1717,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 19 BA-registered IT vacancies (KldB 431–434), Oldenburg (Oldb), Stadt, November 2026; groups 432, 434 withheld for privacy",
+      "rentM2": 11.68,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Oldenburg",
+          "url": "https://dserver.bundestag.de/btd/21/073/2107303.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Oldenburg (Oldb), Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-03403-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Osnabrück",
+      "officialName": "Osnabrück, Stadt",
+      "state": "Lower Saxony",
+      "population": 166257,
+      "areaKm2": 119.8,
+      "densityPerKm2": 1388,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 54,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Osnabrück, Stadt, November 2026",
+      "rentM2": 10.67,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Osnabrück",
+          "url": "https://dserver.bundestag.de/btd/21/073/2107303.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Osnabrück, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-03404-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Paderborn",
+      "officialName": "Paderborn, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 155906,
+      "areaKm2": 179.59,
+      "densityPerKm2": 868,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 53,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Paderborn, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Paderborn",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05774-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Potsdam",
+      "officialName": "Potsdam, Stadt",
+      "state": "Brandenburg",
+      "population": 185137,
+      "areaKm2": 188.24,
+      "densityPerKm2": 984,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 89,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Potsdam, Stadt, November 2026",
+      "rentM2": 14.05,
+      "rentScope": "BBSR asking rent (net cold), 2023, pre-revision series",
+      "profileId": "potsdam",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Potsdam",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1010540"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Potsdam, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-12054-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Regensburg",
+      "officialName": "Regensburg",
+      "state": "Bavaria",
+      "population": 151517,
+      "areaKm2": 80.86,
+      "densityPerKm2": 1874,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 47,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Regensburg, Stadt, November 2026",
+      "rentM2": 13.92,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Regensburg",
+          "url": "https://dserver.bundestag.de/btd/21/062/2106248.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Regensburg, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-09362-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Rostock",
+      "officialName": "Rostock, Hanse- und Universitätsstadt",
+      "state": "Mecklenburg-Western Pomerania",
+      "population": 204929,
+      "areaKm2": 181.38,
+      "densityPerKm2": 1130,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 64,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Rostock, Hanse- und Universitätsstadt, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Rostock, Hanse- und Universitätsstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-13003-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Saarbrücken",
+      "officialName": "Saarbrücken, Landeshauptstadt",
+      "state": "Saarland",
+      "population": 182859,
+      "areaKm2": 167.52,
+      "densityPerKm2": 1092,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 79,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Regionalverband Saarbrücken, November 2026",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Regionalverband Saarbrücken",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-10041-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Siegen",
+      "officialName": "Siegen, Universitätsstadt",
+      "state": "North Rhine-Westphalia",
+      "population": 102450,
+      "areaKm2": 114.69,
+      "densityPerKm2": 893,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 23 BA-registered IT vacancies (KldB 431–434), Siegen-Wittgenstein, November 2026; groups 434 withheld for privacy",
+      "rentM2": null,
+      "rentScope": null,
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Siegen-Wittgenstein",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05970-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Stuttgart",
+      "officialName": "Stuttgart, Landeshauptstadt",
+      "state": "Baden-Württemberg",
+      "population": 609365,
+      "areaKm2": 207.33,
+      "densityPerKm2": 2939,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 219,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Stuttgart, Landeshauptstadt, November 2026",
+      "rentM2": 15.4,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2024, pre-revision series",
+      "profileId": "stuttgart",
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Stuttgart",
+          "url": "https://dserver.bundestag.de/btd/21/024/2102478.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Stuttgart, Landeshauptstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08111-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Trier",
+      "officialName": "Trier, Stadt",
+      "state": "Rhineland-Palatinate",
+      "population": 105054,
+      "areaKm2": 117.06,
+      "densityPerKm2": 897,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 7 BA-registered IT vacancies (KldB 431–434), Trier, kreisfreie Stadt, November 2026; groups 433, 434 withheld for privacy",
+      "rentM2": 10.75,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2024, pre-revision series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Trier",
+          "url": "https://dserver.bundestag.de/btd/21/017/2101785.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Trier, kreisfreie Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-07211-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Tübingen",
+      "officialName": "Tübingen, Universitätsstadt",
+      "state": "Baden-Württemberg",
+      "population": 92607,
+      "areaKm2": 108.07,
+      "densityPerKm2": 857,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 14 BA-registered IT vacancies (KldB 431–434), Tübingen, November 2026; groups 433 withheld for privacy",
+      "rentM2": 12.78,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), Landkreis Tübingen (whole district), 2024, pre-revision series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Tübingen",
+          "url": "https://dserver.bundestag.de/btd/21/024/2102478.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Tübingen",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08416-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Ulm",
+      "officialName": "Ulm, Universitätsstadt",
+      "state": "Baden-Württemberg",
+      "population": 130288,
+      "areaKm2": 118.68,
+      "densityPerKm2": 1098,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 46,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Ulm, Universitätsstadt, November 2026",
+      "rentM2": 12.61,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2024, pre-revision series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Ulm",
+          "url": "https://dserver.bundestag.de/btd/21/024/2102478.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Ulm, Universitätsstadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-08421-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Wuppertal",
+      "officialName": "Wuppertal, Stadt",
+      "state": "North Rhine-Westphalia",
+      "population": 357243,
+      "areaKm2": 168.39,
+      "densityPerKm2": 2122,
+      "referenceDate": "2025-12-31",
+      "itVacancies": null,
+      "itVacanciesScope": "At least 13 BA-registered IT vacancies (KldB 431–434), Wuppertal, Stadt, November 2026; groups 432 withheld for privacy",
+      "rentM2": 8.0,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2024, pre-revision series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Wuppertal",
+          "url": "https://dserver.bundestag.de/btd/21/013/2101369.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Wuppertal, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-05124-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    },
+    {
+      "city": "Würzburg",
+      "officialName": "Würzburg",
+      "state": "Bavaria",
+      "population": 133753,
+      "areaKm2": 87.6,
+      "densityPerKm2": 1527,
+      "referenceDate": "2025-12-31",
+      "itVacancies": 106,
+      "itVacanciesScope": "BA-registered IT vacancies (KldB 431–434), Würzburg, Stadt, November 2026",
+      "rentM2": 12.81,
+      "rentScope": "BBSR asking rent (net cold, first and re-lets), 2025, revised series",
+      "profileId": null,
+      "sources": [
+        {
+          "title": "Destatis — Gemeindeverzeichnis (municipalities by area and population, 31.12.2025)",
+          "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile"
+        },
+        {
+          "title": "Bundestag printed paper quoting BBSR asking rents — Würzburg",
+          "url": "https://dserver.bundestag.de/btd/21/062/2106248.pdf"
+        },
+        {
+          "title": "Bundesagentur für Arbeit — gemeldete Arbeitsstellen, Würzburg, Stadt",
+          "url": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeldete-arbeitsstellen/gemeldete-arbeitsstellen-09663-0-xlsx.xlsx?__blob=publicationFile"
+        }
+      ]
+    }
+  ]
+}
