@@ -105,7 +105,7 @@ describe("supplementary datasets", () => {
     const listedCityRankExceptions = new Set([
       "bht-berlin", "btu-cottbus", "htw-berlin", "hwr-berlin",
       "frankfurt-uas", "th-koeln", "tuhh", "haw-hamburg", "fh-dortmund",
-      "hft-stuttgart", "fh-aachen",
+      "hft-stuttgart", "fh-aachen", "leuphana",
     ]);
 
     for (const row of rows) {
@@ -314,20 +314,23 @@ describe("supplementary datasets", () => {
       }
     }
 
-    expect(idsWith("Annual window open")).toEqual(["bayreuth", "freiburg", "kassel", "kiel", "muenster", "tu-dortmund"]);
+    expect(idsWith("Annual window open")).toEqual([
+      "augsburg", "bayreuth", "freiburg", "haw-hamburg", "hft-stuttgart", "kassel", "kiel", "kit", "muenster",
+      "rwth-aachen", "stuttgart", "tu-dortmund", "tuhh",
+    ]);
     expect(idsWith("Closed for summer")).toContain("th-koeln");
     expect(idsWith("Funding unverified")).toContain("tum");
     expect(rows.every((row) => row.tags?.some((tag) => fundingStates.has(tag)))).toBe(true);
     expect(idsWith("Winter ’27").length).toBeGreaterThan(0);
     expect(idsWith("Open now")).toEqual([
-      "augsburg", "btu-cottbus", "fh-dortmund", "heidelberg", "htw-berlin", "leibniz-hannover", "marburg",
-      "potsdam-hpi", "rostock", "rptu-kaiserslautern", "ruhr-bochum", "tu-dresden", "tum", "wuppertal",
+      "btu-cottbus", "fh-dortmund", "heidelberg", "htw-berlin", "marburg", "rptu-kaiserslautern",
+      "ruhr-bochum", "tu-berlin", "tu-darmstadt", "wuppertal",
     ]);
     expect(rows.flatMap((row) => row.tags ?? []).some((tag) => tag.includes("upcoming"))).toBe(false);
   });
   it("targets public universities only, so no row carries an ownership tag", () => {
     const rows = getDatasets("germany").universities?.rows ?? [];
-    expect(rows).toHaveLength(61);
+    expect(rows).toHaveLength(62);
     expect(rows.filter((row) => row.tags?.some((tag) => tag === "Public" || tag === "Private")).map((row) => row.id)).toEqual([]);
   });
   it("applies the listed-city rank exception without weakening the nationwide limit", () => {
@@ -335,9 +338,9 @@ describe("supplementary datasets", () => {
     const regionalRankExceptions = [
       "bht-berlin", "btu-cottbus", "htw-berlin", "hwr-berlin",
       "frankfurt-uas", "th-koeln", "tuhh", "haw-hamburg", "fh-dortmund",
-      "hft-stuttgart", "fh-aachen",
+      "hft-stuttgart", "fh-aachen", "leuphana",
     ];
-    expect(rows).toHaveLength(61);
+    expect(rows).toHaveLength(62);
     expect(rows.filter((row) => typeof row.values.overallRank !== "number" || row.values.overallRank > 3200).map((row) => row.id)).toEqual([]);
     expect(rows.filter((row) => typeof row.values.overallRank === "number" && row.values.overallRank > 1000).map((row) => row.id).sort()).toEqual(regionalRankExceptions.sort());
     expect(rows.filter((row) => typeof row.values.nonEuTuition !== "number" || row.values.nonEuTuition > 5000).map((row) => row.id)).toEqual([]);
