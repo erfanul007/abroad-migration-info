@@ -24,7 +24,7 @@ const row = (id: string, label: string, lat: number, lng: number, tuition: numbe
 
 describe("UniversityCompareMap", () => {
   it("shows two accessible campus pins over Germany and fits both selections", () => {
-    render(<UniversityCompareMap first={row("a", "Alpha", 48.2, 11.6, 6000)} second={row("b", "Beta", 52.5, 13.3, 0)} />);
+    render(<UniversityCompareMap rows={[row("a", "Alpha", 48.2, 11.6, 6000), row("b", "Beta", 52.5, 13.3, 0)]} />);
 
     expect(screen.getByRole("region", { name: "Selected university locations in Germany" })).toBeInTheDocument();
     expect(screen.getByText("A: Alpha — Alpha CS campus; B: Beta — Beta CS campus")).toBeInTheDocument();
@@ -36,8 +36,15 @@ describe("UniversityCompareMap", () => {
     expect(fitBounds).toHaveBeenCalled();
   });
 
+  it("pins every selected university, up to five", () => {
+    const rows = [0, 1, 2, 3, 4].map((i) => row(`u${i}`, `Uni${i}`, 48 + i, 9 + i, 0));
+    render(<UniversityCompareMap rows={rows} />);
+    expect(screen.getAllByTestId("university-marker")).toHaveLength(5);
+    expect(screen.getByText(/E: Uni4 — Uni4 CS campus/)).toBeInTheDocument();
+  });
+
   it("uses policy-compliant street tiles and degrades to the pin map on tile errors", () => {
-    render(<UniversityCompareMap first={row("a", "Alpha", 48.2, 11.6, 6000)} second={row("b", "Beta", 52.5, 13.3, 0)} />);
+    render(<UniversityCompareMap rows={[row("a", "Alpha", 48.2, 11.6, 6000), row("b", "Beta", 52.5, 13.3, 0)]} />);
     const tiles = screen.getByTestId("street-tiles");
     expect(tiles).toHaveAttribute("data-url", "https://tile.openstreetmap.org/{z}/{x}/{y}.png");
     expect(tiles.getAttribute("data-attribution")).toContain("OpenStreetMap contributors");

@@ -151,3 +151,18 @@ export function markerLabel(row: DatasetRow, kind: DatasetKind): string {
   if (row.label.length <= MARKER_LABEL_FIT) return row.label;
   return row.abbr ?? row.label;
 }
+
+/** 0–100 radar position of `value` within `all` values of one column (best = 100). Ranks are
+ *  log-scaled so #50 vs #100 reads as a real gap next to #1,000. Missing value → null. */
+export function radarAxisScore(column: DatasetColumn, value: unknown, all: number[]): number | null {
+  if (typeof value !== "number" || all.length === 0) return null;
+  const t = column.kind === "rank" ? (v: number) => Math.log(Math.max(v, 1)) : (v: number) => v;
+  const lo = Math.min(...all.map(t));
+  const hi = Math.max(...all.map(t));
+  if (hi === lo) return 100;
+  const share = (t(value) - lo) / (hi - lo);
+  return Math.round(100 * (column.betterWhen === "low" ? 1 - share : share));
+}
+
+/** Map-pin / series letter for the i-th compared row: 0 → "A". */
+export const pinLetter = (index: number) => String.fromCharCode(65 + index);

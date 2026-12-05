@@ -192,3 +192,17 @@ describe("markerLabel", () => {
     expect(markerLabel(uni(label), "universities")).toBe(label);
   });
 });
+
+describe("radarAxisScore", () => {
+  it("maps the best value to 100 and the worst to 0, log-scaled for ranks", async () => {
+    const { radarAxisScore } = await import("@/lib/datasets");
+    const rank = { id: "r", label: "Rank", kind: "rank", betterWhen: "low" } as const;
+    expect(radarAxisScore(rank, 10, [10, 100, 1000])).toBe(100);
+    expect(radarAxisScore(rank, 1000, [10, 100, 1000])).toBe(0);
+    expect(radarAxisScore(rank, 100, [10, 100, 1000])).toBe(50);
+    const fee = { id: "f", label: "Fee", kind: "number", betterWhen: "low" } as const;
+    expect(radarAxisScore(fee, 25, [0, 50, 100])).toBe(75);
+    expect(radarAxisScore(fee, undefined, [0, 100])).toBeNull();
+    expect(radarAxisScore(fee, 5, [5, 5])).toBe(100);
+  });
+});

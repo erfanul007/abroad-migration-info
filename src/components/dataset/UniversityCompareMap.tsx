@@ -8,6 +8,8 @@ import "leaflet/dist/leaflet.css";
 import worldData from "world-atlas/countries-110m.json";
 import type { DatasetRow } from "@/types";
 import { formatNumber } from "@/lib/formatters";
+import { SERIES } from "@/lib/palette";
+import { pinLetter } from "@/lib/datasets";
 
 const GERMANY_BOUNDS: [[number, number], [number, number]] = [[46.5, 5], [55.7, 16.1]];
 const TILE_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
@@ -19,22 +21,19 @@ const germanyFeature = (() => {
   return collection.features.find((item) => String(item.id) === "276" || item.properties?.name === "Germany") as Feature;
 })();
 
-function BoundsController({ first, second }: { first: DatasetRow; second: DatasetRow }) {
+function BoundsController({ rows }: { rows: DatasetRow[] }) {
   const map = useMap();
   useEffect(() => {
-    if (!first.location || !second.location) return;
-    map.fitBounds(latLngBounds(
-      [first.location.lat, first.location.lng],
-      [second.location.lat, second.location.lng],
-    ), { padding: [36, 36], maxZoom: 12 });
-  }, [first, second, map]);
+    const points = rows.flatMap((row) => (row.location ? [[row.location.lat, row.location.lng] as [number, number]] : []));
+    if (points.length) map.fitBounds(latLngBounds(points), { padding: [36, 36], maxZoom: 12 });
+  }, [rows, map]);
   return null;
 }
 
-function markerIcon(label: "A" | "B") {
+function markerIcon(label: string, color: string) {
   return divIcon({
     className: "university-map-marker-shell",
-    html: `<span class="university-map-marker university-map-marker-${label.toLowerCase()}"><span>${label}</span></span>`,
+    html: `<span class="university-map-marker" style="background:${color}"><span>${label}</span></span>`,
     iconSize: [34, 42],
     iconAnchor: [17, 42],
     popupAnchor: [0, -38],
@@ -46,12 +45,12 @@ function tuitionText(row: DatasetRow) {
   return typeof tuition === "number" ? `€${formatNumber(tuition)} non-EU tuition / semester` : "Tuition not available";
 }
 
-function UniversityMarker({ row, label }: { row: DatasetRow; label: "A" | "B" }) {
+function UniversityMarker({ row, label, color }: { row: DatasetRow; label: string; color: string }) {
   if (!row.location) return null;
   return (
     <Marker
       position={[row.location.lat, row.location.lng]}
-      icon={markerIcon(label)}
+      icon={markerIcon(label, color)}
       title={`${label}: ${row.label}, ${row.location.label}`}
       alt={`${label}: ${row.label}`}
       keyboard
@@ -68,14 +67,14 @@ function UniversityMarker({ row, label }: { row: DatasetRow; label: "A" | "B" })
   );
 }
 
-export function UniversityCompareMap({ first, second }: { first: DatasetRow; second: DatasetRow }) {
+export function UniversityCompareMap({ rows }: { rows: DatasetRow[] }) {
   const [tileFailed, setTileFailed] = useState(false);
-  const summary = useMemo(() => {
-    if (!first.location || !second.location) return "University location data is unavailable.";
-    return `A: ${first.label} — ${first.location.label}; B: ${second.label} — ${second.location.label}`;
-  }, [first, second]);
+  const located = rows.some((row) => row.location);
+  const summary = useMemo(() => located
+    ? rows.map((row, i) => `${pinLetter(i)}: ${row.label} — ${row.location?.label ?? "location unavailable"}`).join("; ")
+    : "University location data is unavailable.", [rows, located]);
 
-  if (!first.location || !second.location) {
+  if (!located) {
     return <p className="rounded-lg border p-4 text-sm text-muted-foreground">{summary}</p>;
   }
 
@@ -105,9 +104,8 @@ export function UniversityCompareMap({ first, second }: { first: DatasetRow; sec
             style={{ color: "var(--border)", weight: 1.5, fillColor: "var(--muted)", fillOpacity: tileFailed ? 1 : 0 }}
           />
           {!tileFailed && <TileLayer url={TILE_URL} attribution={TILE_ATTRIBUTION} eventHandlers={{ tileerror: () => setTileFailed(true) }} />}
-          <BoundsController first={first} second={second} />
-          <UniversityMarker row={first} label="A" />
-          <UniversityMarker row={second} label="B" />
+          <BoundsController rows={rows} />
+          {rows.map((row, i) => <UniversityMarker key={row.id} row={row} label={pinLetter(i)} color={SERIES[i % SERIES.length]} />)}
         </MapContainer>
       </div>
     </section>

@@ -1,11 +1,11 @@
 import { describe, expect, it, vi } from "vitest";
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import type { ComparativeDataset } from "@/types";
 import { UniversityCompare } from "@/components/dataset/UniversityCompare";
 
 vi.mock("@/components/dataset/UniversityCompareMap", () => ({
-  UniversityCompareMap: ({ first, second }: { first: { label: string }; second: { label: string } }) => (
-    <div role="region" aria-label="Selected university locations in Germany">Map: {first.label} vs {second.label}</div>
+  UniversityCompareMap: ({ rows }: { rows: { label: string }[] }) => (
+    <div role="region" aria-label="Selected university locations in Germany">Map: {rows.map((r) => r.label).join(" vs ")}</div>
   ),
 }));
 
@@ -80,9 +80,12 @@ describe("UniversityCompare", () => {
   it("compares ranks, admissions facts, and international-student narratives", () => {
     render(<UniversityCompare dataset={dataset} />);
 
-    expect(screen.getByRole("combobox", { name: "First university" })).toHaveTextContent("Alpha Technical University");
-    expect(screen.getByRole("combobox", { name: "Second university" })).toHaveTextContent("Beta University");
-    expect(screen.getByText("First university").closest("label")).toBeNull();
+    expect(screen.getByRole("combobox", { name: "University A" })).toHaveTextContent("Alpha Technical University");
+    expect(screen.queryByRole("combobox", { name: "University B" })).toBeNull();
+    expect(screen.queryByRole("button", { name: /Remove/ })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Add university" }));
+    expect(screen.getByRole("combobox", { name: "University B" })).toHaveTextContent("Beta University");
+    expect(screen.queryByRole("button", { name: "Add university" })).toBeNull();
     expect(screen.getByRole("region", { name: "Selected university locations in Germany" })).toHaveTextContent("Map: Alpha Technical University vs Beta University");
 
     const ranks = screen.getByRole("table", { name: "University subject rank comparison" });
@@ -105,5 +108,19 @@ describe("UniversityCompare", () => {
     expect(screen.getByText("Broad English-taught curriculum")).toBeInTheDocument();
     expect(screen.getByText("Competitive admission")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Alpha admissions/ })).toHaveAttribute("href", "https://example.com/alpha");
+  });
+
+  it("searches the alphabetical picker and removes a selection", () => {
+    render(<UniversityCompare dataset={dataset} />);
+    fireEvent.click(screen.getByRole("button", { name: "Add university" }));
+    fireEvent.click(screen.getByRole("button", { name: "Remove Beta University" }));
+    expect(screen.queryByRole("combobox", { name: "University B" })).toBeNull();
+
+    fireEvent.click(screen.getByRole("combobox", { name: "University A" }));
+    const list = screen.getByRole("listbox", { name: "University A" });
+    expect(within(list).getAllByRole("option").map((o) => o.textContent)).toEqual(["Alpha Technical UniversityAlpha City", "Beta UniversityBeta City"]);
+    fireEvent.change(screen.getByRole("textbox", { name: "Search universities" }), { target: { value: "beta" } });
+    fireEvent.click(within(list).getByRole("button", { name: /Beta University/ }));
+    expect(screen.getByRole("combobox", { name: "University A" })).toHaveTextContent("Beta University");
   });
 });
