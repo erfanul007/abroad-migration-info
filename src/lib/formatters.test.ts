@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { formatScore, formatPercent, formatDate, formatDeadline, deadlineSortKey, scoreTier, orderedTiers, tierLabel, tierColor, scoreToGreen, FILL_MIN, FILL_MAX } from "@/lib/formatters";
+import { formatScore, formatPercent, formatDate, formatDeadline, deadlineSortKey, isDeadlinePast, scoreTier, orderedTiers, tierLabel, tierColor, scoreToGreen, FILL_MIN, FILL_MAX } from "@/lib/formatters";
 import { TIERS, INCLUSION_MIN } from "@/lib/config";
 
 describe("formatScore", () => {
@@ -107,5 +107,19 @@ describe("formatDeadline", () => {
     expect(deadlineSortKey("2027-W03")).toBe("2027-01-18");
     expect(String(deadlineSortKey("2027-01-15")) < String(deadlineSortKey("2027-W03"))).toBe(true);
     expect(deadlineSortKey("")).toBeUndefined();
+  });
+});
+
+describe("isDeadlinePast", () => {
+  const today = new Date(2026, 11, 5);
+  it("is past only after the deadline day", () => {
+    expect(isDeadlinePast("2026-12-04", today)).toBe(true);
+    expect(isDeadlinePast("2026-12-05", today)).toBe(false);
+    expect(isDeadlinePast("2027-01-15", today)).toBe(false);
+  });
+  it("treats an ISO week as open until its Sunday, and empty as not past", () => {
+    expect(isDeadlinePast("2026-W49", today)).toBe(false); // Mon 30 Nov – Sun 6 Dec
+    expect(isDeadlinePast("2026-W48", today)).toBe(true);
+    expect(isDeadlinePast("", today)).toBe(false);
   });
 });

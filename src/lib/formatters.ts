@@ -46,6 +46,16 @@ export function deadlineSortKey(value: string): string | undefined {
   return week ? isoWeekMonday(Number(week[1]), Number(week[2])) : value;
 }
 
+/** True once the whole deadline day (or ISO week, through Sunday) is behind `today` (local date). */
+export function isDeadlinePast(value: string, today: Date = new Date()): boolean {
+  const start = deadlineSortKey(value);
+  if (!start) return false;
+  const end = new Date(`${start}T00:00:00Z`);
+  if (ISO_WEEK.test(value)) end.setUTCDate(end.getUTCDate() + 6);
+  const local = new Date(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()));
+  return end < local;
+}
+
 export type Tier = (typeof TIERS)[number]["id"];
 
 /** Score (0..100) → tier id (first tier whose floor it clears). Rounds to a whole percent FIRST

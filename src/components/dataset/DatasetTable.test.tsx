@@ -207,6 +207,8 @@ describe("DatasetTable", () => {
     expect(headers[headers.length - 1]).toHaveTextContent("Summer ’27 deadline");
     expect(screen.getByText("30/11/2026")).toBeInTheDocument();
     expect(screen.getByText("Week 3, 2027")).toBeInTheDocument();
+    expect(screen.getByText("30/11/2026").closest("td")).toHaveTextContent(/Closed/); // past relative to the real clock
+    expect(screen.getByText("Winter only")).toBeInTheDocument(); // Winter University has no Summer ’27 tag
     fireEvent.click(screen.getByRole("button", { name: "Summer ’27 deadline" }));
     expect(within(screen.getAllByRole("row")[1]).getByText("Early University")).toBeInTheDocument();
     expect(within(screen.getAllByRole("row")[3]).getByText("Winter University")).toBeInTheDocument();

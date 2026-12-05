@@ -72,8 +72,15 @@
       "label": "Summer ’27 deadline",
       "shortLabel": "SS ’27 deadline",
       "kind": "text",
-      "description": "Last date for an international (non-EU, foreign-degree) application for a Summer 2027 start, taken from official pages checked on 2026-12-05. Where a row lists several programmes, the latest summer deadline among them is shown; a week is shown when only the week is published; empty when there is no summer intake for Bangladeshi applicants or no verified date. Past dates mean the window has closed.",
+      "description": "Last date for an international (non-EU, foreign-degree) application for a Summer 2027 start, from official pages checked on 2026-12-05. Where a row lists several programmes, the earliest deadline still ahead on 2026-12-05 is shown (or the latest one if all have passed); a week is shown when only the week is published; empty when there is no summer intake for Bangladeshi applicants or no verified date. Past dates are marked closed.",
       "betterWhen": "low"
+    },
+    {
+      "id": "winterDeadline",
+      "label": "Winter ’27/28 deadline",
+      "shortLabel": "WS ’27/28 deadline",
+      "kind": "text",
+      "description": "Last date for an international (non-EU, foreign-degree) application for a Winter 2027/28 start, from official pages checked on 2026-12-05. Where a row lists several programmes, the earliest deadline still ahead on 2026-12-05 is shown; where pages conflict for one programme, the earlier (safe) date is shown; recurring dates without a printed year are read as the 2027/28 cycle. Empty when the window is unpublished or unverified. Past dates are marked closed."
     },
     {
       "id": "programs",
@@ -146,7 +153,8 @@
       "tags": [
         "Open now",
         "Tuition fee",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.4175113,
@@ -175,7 +183,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain. Scientific Computing (non-EU final 1 Jan 2027): maths ≥24 ECTS met (~34 ECTS incl. numerical methods, ODE/PDE); practical CS ≥24 incl. advanced CS (graphics, AI) met; application area ≥16 ECTS is the gap — physics is 7 local cr ≈11 ECTS unless electronics/circuits count. IELTS 6.5 met. €1,500/semester tuition needs funding under her preference. DACS reopens 1 Feb 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-01"
+        "summerDeadline": "2027-01-01",
+        "winterDeadline": "2027-03-15"
       },
       "detail": {
         "summary": "A strong fit when Tanima wants data, software systems or scientific-computing depth, with a lower living-cost profile than Munich but Baden-Württemberg tuition. Admissions (2026-12-05): Open now; see the application window column.",
@@ -240,9 +249,10 @@
       "label": "University of Munich (LMU)",
       "sublabel": "Munich, Bavaria",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -272,7 +282,8 @@
         "applicationFee": 75,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-15"
+        "summerDeadline": "2026-11-15",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "LMU's current English Statistics and Data Science master's is a valid quantitative computing route, but admission depends on substantial formal statistics and mathematics rather than software experience alone. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -328,9 +339,10 @@
       "label": "Technical University of Munich (TUM)",
       "sublabel": "Heilbronn, Baden-Württemberg",
       "tags": [
-        "Opens Feb ’27",
+        "Closed now",
         "Tuition unclear",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -360,7 +372,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Fails (GRE). Information Engineering requires GRE/GATE (Q164, AW4.0) for Bangladeshi bachelors — none. Summer '27 closed 30 Nov; tuition rises to €4,600–6,800 from WS27/28. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "Funding unverified: DAAD lists no tuition for Heilbronn Information Engineering; TUM does not explicitly state a programme fee on the fetched page. Confirm before relying on zero tuition. Munich/Garching Informatics is a different paid degree.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Munich Informatics/DEA (English) require a bachelor equivalent to TUM Informatics plus a written test.",
-        "summerDeadline": "2026-11-30"
+        "summerDeadline": "2026-11-30",
+        "winterDeadline": "2027-04-01"
       },
       "detail": {
         "summary": "TUM qualifies on the English M.Sc. Information Engineering at its Heilbronn campus: machine learning, software engineering, GPU and parallel computing and chip-design electives, no German requirement, and a CSE bachelor mapped credit-by-credit. Its former qualifying programme, Informatics: Games Engineering, now costs €6,000 per semester and fails the tuition ceiling; this programme's no-tuition status rests on DAAD and TUM's fee structure rather than an explicit TUM statement. Admissions (2026-12-05): Opens Feb ’27; see the application window column.",
@@ -436,8 +449,8 @@
       "abbr": "UHH",
       "sublabel": "Hamburg",
       "tags": [
-        "Opens Feb ’27",
-        "Tuition-free"
+        "Tuition-free",
+        "Winter ’27"
       ],
       "location": {
         "lat": 53.5975929,
@@ -466,7 +479,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain (stochastics). DSAI (winter, 15 Feb–31 Mar 2027): ≥60 CS met, ≥24 maths met (~34), but ≥6 ECTS stochastics — one statistics course ≈4.9 ECTS unless numerical/simulation counts. IELTS 7.0 met; ~20 places from ~1,700 applicants, so grade (≈1.26) helps. IAS: details unverified. Combined BSc+MSc check: DSAI FAQ explicitly allows courses outside the bachelor (e.g. a master's), but her MSc has no stochastics course, so the 6 ECTS probability/statistics minimum stays ≈4.9 unless DIU's Advanced Data Analytics syllabus is accepted as statistics. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-03-31"
       },
       "detail": {
         "summary": "A focused AI and intelligent-systems option that suits a CSE/software applicant seeking an English programme in a large employment market. Admissions (2026-12-05): Opens Feb ’27; see the application window column.",
@@ -526,8 +540,8 @@
       "label": "University of Tübingen",
       "sublabel": "Tübingen, Baden-Württemberg",
       "tags": [
-        "Opens Feb ’27",
-        "Tuition fee"
+        "Tuition fee",
+        "Winter ’27"
       ],
       "location": {
         "lat": 48.5348721,
@@ -556,7 +570,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (funding blocker). Machine Learning (winter, to 30 Apr 2027): grade ≤2.0 met, ≥27 maths and ≥18 CS (6 algorithms) met, IELTS 7.0 met. €1,500/semester tuition needs funding. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Informatik M.Sc. language not confirmed English.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-04-30"
       },
       "detail": {
         "summary": "A high-upside choice for a deliberate ML specialisation, but more mathematically selective than a general software-engineering programme. Admissions (2026-12-05): Opens Feb ’27; see the application window column.",
@@ -604,8 +619,8 @@
       "label": "Free University of Berlin (FU Berlin)",
       "sublabel": "Berlin",
       "tags": [
-        "Opens Apr ’27",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -635,7 +650,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (DS, stats borderline) / Fails (Bioinformatics). Data Science (winter, NC to ~31 May 2027): ≥20 LP maths met but the 5 LP probability/statistics sub-minimum is borderline (≈4.9); ≥10 CS met; C1 met; only top 20 admitted. Computational Sciences: B1 met, maths/CS base fits — Likely. Bioinformatics needs 25 CP biology/chemistry — fails. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Berlin/Hamburg commuter-belt catalogue sweep 2026-12-05 added: M.Sc. Computational Sciences. Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Computational Sciences and Bioinformatics (English) not checked.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "A tuition-free English Data Science option in Berlin, strongest for Tanima if her CSE transcript contains enough formal mathematics and statistics. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -708,9 +724,10 @@
       "abbr": "Uni Bonn",
       "sublabel": "Bonn, North Rhine-Westphalia",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 50.7272365,
@@ -739,7 +756,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Unlikely. CS: 18 maths met; 14 ECTS algorithm theory borderline (algorithms + DS ≈13); 12-ECTS bachelor thesis — her project is 6 cr ≈9.7. Bonn states >99% of Bangladeshi applicants are rejected. Summer closed 1 Nov. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-01"
+        "summerDeadline": "2026-11-01",
+        "winterDeadline": "2027-05-01"
       },
       "detail": {
         "summary": "A broad, tuition-free CS option that can suit Tanima well if her undergraduate module distribution meets Bonn's formal subject requirements. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -804,9 +822,10 @@
       "abbr": "UGOE",
       "sublabel": "Göttingen, Lower Saxony",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 51.5559332,
@@ -835,7 +854,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain. Applied Data Science: entry rules not fully published on the fetched page; dMAT recommended and video interview. Winter deadline 1 May 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-01"
+        "summerDeadline": "2026-11-01",
+        "winterDeadline": "2027-05-01"
       },
       "detail": {
         "summary": "A practical tuition-free data-science option in a lower-cost university city, best when Tanima can document solid statistics and quantitative coursework. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -901,7 +921,8 @@
       "tags": [
         "Open now",
         "Tuition fee",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 48.0150106,
@@ -930,7 +951,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain — deadline 15 Dec 2026. CS: 'strong mathematics and theoretical CS' background expected; maths is strong, theory thin. IELTS 7.0 met; GRE optional. €1,500/semester tuition requires funding. Embedded Systems Eng. (same deadline) fits the electronics/embedded credits (22 local cr). Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-12-15"
+        "summerDeadline": "2026-12-15",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "A good AI/robotics-oriented fit with a respected CS faculty, balanced against Baden-Württemberg tuition and a smaller local job market. Admissions (2026-12-05): Open now; see the application window column.",
@@ -975,9 +997,10 @@
       "abbr": "RWTH",
       "sublabel": "Aachen, North Rhine-Westphalia",
       "tags": [
-        "Open now",
+        "Closed now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 50.7788263,
@@ -995,8 +1018,8 @@
         "nonEuTuition": 0,
         "applicationFee": 0,
         "programs": "M.Sc. Software Systems Engineering; M.Sc. Data Science",
-        "intakes": "Winter 2027 · October start",
-        "applicationWindow": "Open now — Checked 2026-12-05 on official pages (no year printed): non-EU Winter '27/28 1 Dec–1 Mar (open now). Summer '27 closed 1 Sep 2026; SSE starts in winter only.",
+        "intakes": "Summer 2027 · April start; Winter 2027 · October start",
+        "applicationWindow": "Checked 2026-12-05 on official pages (no year printed): non-EU Winter '27/28 'December to March 1st' (open now, closes 1 Mar 2027). Summer '27 non-EU deadline was 1 Sep 2026 (closed); SSE starts in winter only, Data Science in summer or winter.",
         "tuition": "€0 tuition",
         "semesterFee": "About €300–€320 per semester; verify current amount",
         "applicationRoute": "Direct via RWTHonline (no uni-assist mentioned)",
@@ -1006,7 +1029,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Fails (GRE). SSE and Data Science require GRE (quant >75th percentile, AW ≥3.5) for non-EU applicants — she has none. Would need the GRE before 1 Mar 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-09-01"
+        "summerDeadline": "2026-09-01",
+        "winterDeadline": "2027-03-01"
       },
       "detail": {
         "summary": "One of the clearest matches for Tanima's CSE and software-engineering profile, especially if she prefers rigorous software systems over a general data-science degree. Admissions (2026-12-05): Open now; see the application window column.",
@@ -1058,6 +1082,10 @@
           {
             "title": "RWTH – Data Science M.Sc.",
             "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~pzpc/data-science-m-sc/?lidx=1"
+          },
+          {
+            "title": "RWTH – master's application deadlines for international applicants",
+            "url": "https://www.rwth-aachen.de/cms/root/Studium/Vor-dem-Studium/Bewerbung-um-einen-Studienplatz/Master-Bewerbung/~dqml/Bewerbung-Master-Internationale/?lidx=1"
           }
         ]
       }
@@ -1068,8 +1096,8 @@
       "abbr": "FAU",
       "sublabel": "Erlangen / Nuremberg, Bavaria",
       "tags": [
-        "Opens Feb ’27",
-        "Tuition fee"
+        "Tuition fee",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.5757585,
@@ -1098,7 +1126,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Fails (GRE, theory). AI requires GRE General plus GRE Mathematics Subject Test (or GATE) for non-Lisbon nationals — none; ≥15 ECTS theoretical CS and logic not on her transcript; €4,000/semester tuition from SS 2027 needs funding. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "FAU covers both Erlangen and Nuremberg: AI and Computational Engineering are stronger technical choices, while English International Information Systems is predominantly taught in Nuremberg and aligns with Tanima's software-industry experience. Admissions (2026-12-05): Opens Feb ’27; see the application window column.",
@@ -1160,9 +1189,10 @@
       "abbr": "TUD",
       "sublabel": "Dresden, Saxony",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -1192,7 +1222,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (winter). CS: provisional credit map clears all five area minimums (systems 24, theory/algorithms 13 incl. labs, maths 29, architecture 9.7, programming 29 ECTS); C1 met (IELTS 7.0, no band <6.0). GRE strongly recommended — absent. Summer closed 30 Nov; winter 1 Apr–31 May 2027. Searchable transcript needed. CMS also fits (B2). Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Distributed Systems Engineering and Computational Logic are being discontinued.",
-        "summerDeadline": "2026-11-30"
+        "summerDeadline": "2026-11-30",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "A cost-effective technical-university option with lower living costs than Germany's largest cities and suitable CS/systems pathways. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -1256,7 +1287,8 @@
       "tags": [
         "Open now",
         "Tuition fee",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.0141228,
@@ -1285,7 +1317,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Fails (CS, GRE) / Uncertain (CDS). CS requires GRE/GATE for non-Lisbon bachelors (Bangladesh) — none. Computational & Data Science: maths ≥20 CP met, B2 met; GRE requirement summary-derived — verify. €1,500 tuition needs funding. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-06-15"
       },
       "detail": {
         "summary": "A technically strong option for software and systems, but Tanima should verify the current English-only study path rather than assuming the whole degree is English. Admissions (2026-12-05): Open now; see the application window column.",
@@ -1332,6 +1365,10 @@
           {
             "title": "KIT Computational and Data Science M.Sc.",
             "url": "https://cds.math.kit.edu/english/master.php"
+          },
+          {
+            "title": "KIT – application deadlines table",
+            "url": "https://www.sle.kit.edu/english/vorstudium/3968.php"
           }
         ]
       }
@@ -1343,7 +1380,8 @@
       "tags": [
         "Open now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 51.969,
@@ -1358,7 +1396,7 @@
         "applicationFee": 0,
         "programs": "M.Sc. Information Systems; M.Sc. Data Science; M.Sc. Geoinformatics and Spatial Data Science",
         "intakes": "Summer 2027 · April start; Winter 2027 · October start",
-        "applicationWindow": "Open now — checked 2026-12-05 on central pages: non-EU Summer '27 deadline 15 Jan 2027 (some programmes 15 Mar); Winter '27/28 May–15 Jul 2027. Programme-specific mapping inferred.",
+        "applicationWindow": "Open now — checked 2026-12-05 on central pages: non-EU Summer '27 deadline 15 Jan 2027 (some programmes 15 Mar); Winter '27/28 May–15 Jul 2027. Programme-specific mapping inferred. Data Science: non-EU should apply by the non-binding 30 Nov (passed); Geoinformatics: non-EU deadlines 30 Nov (summer, closed) and 31 May (winter), stated as binding. Information Systems page unreadable.",
         "tuition": "€0 tuition",
         "semesterFee": "€369.50 for Winter 2026/27",
         "applicationRoute": "Direct via the central online application portal for all master's programmes — no uni-assist named",
@@ -1372,7 +1410,8 @@
         "swe": 427,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Data Science and Geoinformatics pages returned 404 — unresolved.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "M.Sc. Information Systems is English-completable at University of Münster. Admissions (2026-12-05): Open now; see the application window column.",
@@ -1453,6 +1492,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -1482,7 +1522,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain (CS) / Fails (ISM). CS (open admission, to 28 Feb 2027): 18 maths and 30 CS CP met; the 12 CP theoretical-CS block is the known gap (no automata/formal-languages course). ISM (to 15 Jan 2027) needs 18 CP business incl. 6 finance/accounting; she has economics + accounting = 5 local cr ≈8 ECTS → fails. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Berlin/Hamburg commuter-belt catalogue sweep 2026-12-05 added: M.Sc. Scientific Computing. Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-02-28"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-03-15"
       },
       "detail": {
         "summary": "A strong tuition-free fit for Tanima in Berlin's job market; the programme page now states it is taught in English (B2 required), though module-level language and formal equivalence checks still decide admission. Admissions (2026-12-05): Open now; see the application window column.",
@@ -1545,6 +1586,10 @@
           {
             "title": "TU Berlin Scientific Computing M.Sc.",
             "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/scientific-computing-m-sc"
+          },
+          {
+            "title": "BCCN – master application (deadline 15 Mar 2027)",
+            "url": "https://www.bccn-berlin.de/master-program-application.html"
           }
         ]
       }
@@ -1554,9 +1599,10 @@
       "label": "University of Würzburg",
       "sublabel": "Würzburg, Bavaria",
       "tags": [
-        "Opens Jan ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -1586,7 +1632,8 @@
         "ml": 615,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. AI & XR takes no new students from WS27/28; Satellite Technology discontinued.",
-        "summerDeadline": "2026-10-31"
+        "summerDeadline": "2026-10-31",
+        "winterDeadline": "2027-03-15"
       },
       "detail": {
         "summary": "M.Sc. Computer Science is English-completable at University of Würzburg. Admissions (2026-12-05): Opens Jan ’27; see the application window column.",
@@ -1644,8 +1691,8 @@
       "abbr": "RUB",
       "sublabel": "Bochum, North Rhine-Westphalia",
       "tags": [
-        "Open now",
-        "Tuition-free"
+        "Tuition-free",
+        "Winter ’27"
       ],
       "location": {
         "lat": 51.4441576,
@@ -1664,7 +1711,7 @@
         "applicationFee": 0,
         "programs": "M.Sc. Computer Science",
         "intakes": "Winter 2027 · October start",
-        "applicationWindow": "Open now — checked 2026-12-05 on the faculty page: non-EU applicants start in winter only; Winter '27/28 window opened first half of Nov 2026 and closes 15 Dec 2026 23:59 CET (open now). EU applicants have a second window to 30 Apr 2027.",
+        "applicationWindow": "Checked 2026-12-05 on the faculty page: non-EU applicants start in winter only; Winter '27/28 window opened first half of Nov 2026 and closes 15 Dec 2026 23:59 CET (open now). EU applicants have a second window to 30 Apr 2027.",
         "tuition": "€0 tuition",
         "semesterFee": "Semester contribution applies",
         "applicationRoute": "Direct: apply.cs.rub.de (CS Graduate Applications), no uni-assist; then mandatory Zoom consultation and online enrolment",
@@ -1674,7 +1721,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely — deadline 15 Dec 2026. CS (winter; non-EU only window closes 15 Dec 2026): ≥180 ECTS met; ≥50 ECTS fundamentals map well (programming, SE, computer engineering, networks, OS, databases); ≥18 maths met. English C1: IELTS 7.0 met (reading exactly 7.0). One open point: whether RUB's CS-module list expects theory content. Direct apply.cs.rub.de, no uni-assist — act this week. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Applied CS and IT-Security masters need German (TestDaF 16) for internationals — excluded.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2026-12-15"
       },
       "detail": {
         "summary": "A practical tuition-free English CS option for Tanima, with lower regional living costs and access to the broader Rhine-Ruhr job market. Admissions (2026-12-05): Open now; see the application window column.",
@@ -1733,6 +1781,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -1751,7 +1800,7 @@
         "applicationFee": 75,
         "programs": "M.Sc. Computer Science",
         "intakes": "Summer 2027 · April start; Winter 2027 · October start",
-        "applicationWindow": "Open now — checked 2026-12-05 on the programme page: uni-assist document windows October–December (summer) and May–June (winter); closing day not stated.",
+        "applicationWindow": "Open now — checked 2026-12-05 on Kiel's uni-assist deadlines page: foreign degree, admission-free master's closes 'bis spätestens 15.01.' (summer) and '15.07.' (winter), no year printed — read as 15 Jan 2027 and 15 Jul 2027. The programme page describes October–December and May–June uni-assist windows instead — conflict; apply by the earlier dates.",
         "tuition": "€0 tuition",
         "semesterFee": "€403 for Winter 2026/27 plus one-time €55 enrolment fee",
         "applicationRoute": "uni-assist, then 30–45 min online oral exam",
@@ -1762,7 +1811,8 @@
         "cse": 395,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "M.Sc. Computer Science is English-completable at Kiel University. Admissions (2026-12-05): Open now; see the application window column.",
@@ -1828,7 +1878,8 @@
       "tags": [
         "Open now",
         "Tuition fee",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 48.7451652,
@@ -1847,7 +1898,7 @@
         "applicationFee": 0,
         "programs": "M.Sc. INFOTECH; M.Sc. Computer Science; M.Sc. Computational Linguistics",
         "intakes": "Summer 2027 · April start; Winter 2027 · October start",
-        "applicationWindow": "Open now — Checked 2026-12-05 on official pages (recurring dates): INFOTECH and Computer Science Summer '27 15 May–15 Jul 2026 (closed); Winter '27/28 15 Nov 2026–15 Jan 2027 (open now). Computational Linguistics Summer '27 1 Dec 2026–15 Jan 2027 (open now); Winter 15 May–15 Jul 2027.",
+        "applicationWindow": "Open now — Checked 2026-12-05 on official pages (recurring dates): INFOTECH and Computer Science Summer '27 15 May–15 Jul 2026 (closed); Winter '27/28 15 Nov 2026–15 Jan 2027 (open now). Computational Linguistics Summer '27 1 Dec 2026–15 Jan 2027 (open now); Winter 15 May–15 Jul 2027. CS page: the portal opens about 1.5 months before the 15 Jan deadline.",
         "tuition": "€1,500 per semester for most non-EU students",
         "semesterFee": "Administrative and student-services fees apply",
         "applicationRoute": "Direct via C@MPUS with programme supplementary form; official international page: 'Non-EU citizens also apply using … C@MPUS' — no uni-assist",
@@ -1857,7 +1908,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (funding blocker). CS (English) and INFOTECH (winter, to 15 Jan 2027): ≥70% CGPA met (95.75%); ≥6 semesters CS met; IELTS 7.0 met (Stuttgart does not accept an English-taught bachelor as proof — IELTS needed, which she has). INFOTECH is EE/IT-oriented. €1,500/semester tuition fails the tuition-free preference unless funded. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. AI & Data Science and Autonomous Systems are German-only.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-01-15"
       },
       "detail": {
         "summary": "Attractive for an information-technology or engineering-oriented direction and the Stuttgart employer market, but programme fit must be checked carefully for a software-focused CSE transcript. Admissions (2026-12-05): Open now; see the application window column.",
@@ -1929,6 +1981,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -1958,7 +2011,8 @@
         "swe": 653,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-12-31"
+        "summerDeadline": "2026-12-31",
+        "winterDeadline": ""
       },
       "detail": {
         "summary": "M.Sc. Data Science is English-completable at University of Marburg. Admissions (2026-12-05): Open now; see the application window column.",
@@ -2018,7 +2072,8 @@
       "tags": [
         "Open now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.8775091,
@@ -2047,7 +2102,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain. CS / AI & ML / IT Security (to 15 Jan 2027; only one per intake): content-based (≥60 ECTS core-equivalent) — algorithms, systems, SE and maths map well; theory is thin. Without GRE (V155/Q165/AW3.5) or GATE she must pass a 90-minute on-site English entrance exam if competencies are not confirmed from documents. IELTS 7.0 met. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "A strong tuition-free match for software systems, AI and security-oriented study, close to the Frankfurt technology market. Admissions (2026-12-05): Open now; see the application window column.",
@@ -2094,6 +2150,10 @@
           {
             "title": "TU Darmstadt IT Security",
             "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_341504.en.jsp"
+          },
+          {
+            "title": "TU Darmstadt – master's application deadlines table",
+            "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbungsfristen/bachelor_studiengaenge_2/index.en.jsp"
           }
         ]
       }
@@ -2105,7 +2165,8 @@
       "tags": [
         "Closed now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.257,
@@ -2134,7 +2195,8 @@
         "ds": 394,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-15"
+        "summerDeadline": "2026-11-15",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "M.Sc. Computer Science; Data Science and Artificial Intelligence; Cybersecurity is English-completable at Saarland University. Admissions (2026-12-05): Closed now; see the application window column.",
@@ -2207,9 +2269,10 @@
       "label": "Leibniz University Hannover",
       "sublabel": "Hannover, Lower Saxony",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -2239,7 +2302,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain (theory). CS English option: C1 met (IELTS 7.0); restricted admission weighs CS fundamentals incl. theory/logic — no automata/computability course. Winter 15 Apr–31 May 2027 via VPD. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-30"
+        "summerDeadline": "2026-11-30",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "A broad public-university CS option covering Hannover with both intakes; it suits Tanima if she can meet the demanding C1 English and formal curriculum review. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -2305,8 +2369,8 @@
       "abbr": "HHU",
       "sublabel": "Düsseldorf, North Rhine-Westphalia",
       "tags": [
-        "Closed now",
-        "Tuition-free"
+        "Tuition-free",
+        "Winter ’27"
       ],
       "location": {
         "lat": 51.1907733,
@@ -2335,7 +2399,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely. AI & Data Science: ≥30 ECTS maths covering analysis, linear algebra, stochastics — total met, probability depth borderline (≈4.9 ECTS); grade ≈1.26 beats the lowest admitted non-EU grade (1.4); IELTS 6.0 met. Winter only; 2027 dates not yet published. Combined BSc+MSc check: HHU counts maths courses from a Bachelor's or Master's; the rule is 30 ECTS covering analysis, linear algebra and statistics/stochastics OR numerical mathematics — her calculus, linear algebra, ODE/PDE, engineering maths, statistics and numerical methods (~34 ECTS) meet it, so the earlier probability-depth worry falls away. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": ""
       },
       "detail": {
         "summary": "A focused English AI/data-science option in Düsseldorf with no tuition, but formal grade and quantitative-background thresholds matter more than software work experience. Admissions (2026-12-05): Closed now; see the application window column.",
@@ -2395,8 +2460,8 @@
       "label": "Bielefeld University",
       "sublabel": "Bielefeld, North Rhine-Westphalia",
       "tags": [
-        "Opens Jun ’27",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -2426,7 +2491,8 @@
         "swe": 623,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "M.Sc. Intelligent Systems (English branch); M.Sc. Data Science is English-completable at Bielefeld University. Admissions (2026-12-05): Opens Jun ’27; see the application window column.",
@@ -2491,8 +2557,8 @@
       "label": "University of Bremen",
       "sublabel": "Bremen",
       "tags": [
-        "Opens Feb ’27",
-        "Tuition-free"
+        "Tuition-free",
+        "Winter ’27"
       ],
       "location": {
         "lat": 53.106,
@@ -2521,7 +2587,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (AIIS) / Possible (Digital Media). AI & Intelligent Systems (winter 1 Feb–15 Mar 2027): CS bachelor with AI coursework fits; exact credit rules not retrieved. Digital Media: C1 and ≥150 ECTS met but needs a video portfolio and is media-oriented. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-03-15"
       },
       "detail": {
         "summary": "M.Sc. Artificial Intelligence and Intelligent Systems is English-completable at University of Bremen. Admissions (2026-12-05): Opens Feb ’27; see the application window column.",
@@ -2594,9 +2661,10 @@
       "label": "University of Regensburg",
       "sublabel": "Regensburg, Bavaria",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -2626,7 +2694,8 @@
         "swe": 858,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Data Science and Human-Centred AI pages not located.",
-        "summerDeadline": "2026-12-01"
+        "summerDeadline": "2026-12-01",
+        "winterDeadline": "2027-06-01"
       },
       "detail": {
         "summary": "M.Sc. Computer Science is English-completable at University of Regensburg. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -2695,8 +2764,8 @@
       "label": "Ulm University",
       "sublabel": "Ulm, Baden-Württemberg",
       "tags": [
-        "Opens Apr ’27",
         "Tuition fee",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -2726,7 +2795,8 @@
         "cse": 406,
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "M.Sc. Cognitive Systems; M.Sc. Mathematical Data Science is English-completable at Ulm University. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -2787,8 +2857,8 @@
       "label": "University of Konstanz",
       "sublabel": "Konstanz, Baden-Württemberg",
       "tags": [
-        "Opens Mar ’27",
-        "Tuition fee"
+        "Tuition fee",
+        "Winter ’27"
       ],
       "location": {
         "lat": 47.6899,
@@ -2817,7 +2887,8 @@
         "swe": 614,
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-04-15"
       },
       "detail": {
         "summary": "M.Sc. Computer and Information Science is English-completable at University of Konstanz. Admissions (2026-12-05): Opens Mar ’27; see the application window column.",
@@ -2878,9 +2949,10 @@
       "label": "University of Rostock",
       "sublabel": "Rostock, Mecklenburg-Vorpommern",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -2910,7 +2982,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (winter). CSI: ≥85% CGPA met (95.75%), maths ≥18 met, theoretical CS ≥12 CP is a gap but up to 9 CP may be made up in year one; IELTS 7.0 met. Summer closed 30 Nov; winter 1 Apr–31 May 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-30"
+        "summerDeadline": "2026-11-30",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "M.Sc. Computer Science International is English-completable at University of Rostock. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -2971,6 +3044,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -3000,7 +3074,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely. Data Science (to 15 Jan 2027): ≥44 CP in maths/CS/statistics clearly met; English B2 met; no German. uni-assist via International Office; APS not required for Bangladesh. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. New Computer Science / Applied CS masters from SoSe 2027: English teaching expected, decision and dates pending.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "A tuition-free English Data Science option with excellent ML and software rankings, best for Tanima only if her CSE degree contains substantial formal statistics and mathematics. Admissions (2026-12-05): Open now; see the application window column.",
@@ -3061,9 +3136,10 @@
       "label": "University of Potsdam / Hasso Plattner Institute",
       "sublabel": "Potsdam, Brandenburg",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -3093,7 +3169,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain (CS) / Likely (Cognitive Systems). HPI CS: subject minimums (algorithms/theory ≥14, programming ≥15, maths ≥15, technical CS ≥10) plausibly met except theory depth; GRE optional but 15% of ranking — none. Cognitive Systems (Univ. Potsdam): C1 met, ~6 CP programming met, maths/CS basics met — good research fit (language, learning, reasoning). Winter only. Combined BSc+MSc check: Digital Health: 12 ECTS data science/ML is met only by adding MSc courses (BSc data mining + AI ≈11); HPI says the board may accept 'comparable achievements' case by case; healthcare bridge modules remain missing. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Berlin/Hamburg commuter-belt catalogue sweep 2026-12-05 added: M.Sc. Cognitive Systems: Language, Learning and Reasoning. Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-12-01"
+        "summerDeadline": "2026-12-01",
+        "winterDeadline": "2027-06-01"
       },
       "detail": {
         "summary": "A particularly strong software-oriented fit for Tanima, combining HPI's practical industry links with a tuition-free University of Potsdam degree. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -3145,9 +3222,10 @@
       "label": "TU Braunschweig",
       "sublabel": "Braunschweig, Lower Saxony",
       "tags": [
-        "Opens Feb ’27",
+        "Closed now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 52.2736,
@@ -3176,7 +3254,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (winter). Data Science: related bachelor with programming skills — met; English minimum in regulations (IELTS 7.5 safe). €75 assessment fee. Summer closed 15 Sep; winter 1 Feb–15 Mar 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-09-15"
+        "summerDeadline": "2026-09-15",
+        "winterDeadline": "2027-03-15"
       },
       "detail": {
         "summary": "M.Sc. Data Science; M.Sc. Computational Sciences in Engineering is English-completable at TU Braunschweig. Admissions (2026-12-05): Opens Feb ’27; see the application window column.",
@@ -3244,6 +3323,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -3273,7 +3353,8 @@
         "swe": 637,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "M.Sc. Computer Science is English-completable at University of Bayreuth. Admissions (2026-12-05): Open now; see the application window column.",
@@ -3329,9 +3410,10 @@
       "label": "University of Mannheim",
       "sublabel": "Mannheim, Baden-Württemberg",
       "tags": [
-        "Opens Apr ’27",
+        "Closed now",
         "Tuition fee",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.4836,
@@ -3360,7 +3442,8 @@
         "ml": 500,
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Social Data Science (English) not checked.",
-        "summerDeadline": "2026-11-15"
+        "summerDeadline": "2026-11-15",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "Mannheim M.Sc. Data Science is English-completable at University of Mannheim. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -3413,9 +3496,10 @@
       "label": "RPTU Kaiserslautern-Landau",
       "sublabel": "Kaiserslautern, Rhineland-Palatinate",
       "tags": [
-        "Open now",
+        "Closed now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.425,
@@ -3429,7 +3513,7 @@
         "applicationFee": 60,
         "programs": "M.Sc. Computer Science; M.Sc. Embedded Computing Systems; M.Sc. Mathematics for Technology and Data Science (English)",
         "intakes": "Summer 2027 · April start; Winter 2027 · October start",
-        "applicationWindow": "Open now — checked 2026-12-05 on official portals: Computer Science non-EU Summer '27 deadline 31 Oct 2026 (closed); Winter '27/28 deadline 30 Apr 2027 (open now). Embedded Computing Systems Summer '27 1 May–31 Oct 2026 (closed); Winter '27/28 1 Nov 2026–30 Apr 2027 (open now).",
+        "applicationWindow": "Checked 2026-12-05 on official portals: Computer Science non-EU Summer '27 deadline 31 Oct 2026 (closed); Winter '27/28 deadline 30 Apr 2027 (open now). Embedded Computing Systems Summer '27 1 May–31 Oct 2026 (closed); Winter '27/28 1 Nov 2026–30 Apr 2027 (open now).",
         "tuition": "€0 tuition",
         "semesterFee": "€381.80 for Winter 2026/27 (Kaiserslautern, attendance students)",
         "applicationRoute": "Direct international-master portals (ApplyMSc CS / EIT); €60 assessment fee must arrive within one week of the deadline",
@@ -3444,7 +3528,8 @@
         "swe": 191,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Data Analytics in Economics & Business announced for WS27/28 (in accreditation).",
-        "summerDeadline": "2026-10-31"
+        "summerDeadline": "2026-10-31",
+        "winterDeadline": "2027-04-30"
       },
       "detail": {
         "summary": "M.Sc. Computer Science; M.Sc. Embedded Computing Systems is English-completable at RPTU Kaiserslautern-Landau. Admissions (2026-12-05): Open now; see the application window column.",
@@ -3511,6 +3596,7 @@
         "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -3540,7 +3626,8 @@
         "swe": 305,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-15"
+        "summerDeadline": "2026-11-15",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "M.Sc. Data and Knowledge Engineering is English-completable at Otto von Guericke University Magdeburg. Admissions (2026-12-05): Closed now; see the application window column.",
@@ -3601,9 +3688,10 @@
       "label": "University of Lübeck",
       "sublabel": "Lübeck, Schleswig-Holstein",
       "tags": [
-        "Opens Feb ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -3633,7 +3721,8 @@
         "swe": 547,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2026-10-15",
+        "winterDeadline": "2027-04-01"
       },
       "detail": {
         "summary": "M.Sc. Robotics and Autonomous Systems is English-completable at University of Lübeck. Admissions (2026-12-05): Opens Feb ’27; see the application window column.",
@@ -3701,6 +3790,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -3730,7 +3820,8 @@
         "swe": 572,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "M.Sc. Computer Science is English-completable at University of Kassel. Admissions (2026-12-05): Open now; see the application window column.",
@@ -3800,7 +3891,8 @@
       "tags": [
         "Open now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 48.3334,
@@ -3829,7 +3921,8 @@
         "swe": 493,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. SE Elite 2027 window unpublished.",
-        "summerDeadline": "2027-03-01"
+        "summerDeadline": "2027-03-01",
+        "winterDeadline": "2027-09-01"
       },
       "detail": {
         "summary": "M.Sc. Data Science is English-completable at University of Augsburg. Admissions (2026-12-05): Open now; see the application window column.",
@@ -3894,8 +3987,8 @@
       "label": "University of Wuppertal",
       "sublabel": "Wuppertal, North Rhine-Westphalia",
       "tags": [
-        "Open now",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -3910,7 +4003,7 @@
         "applicationFee": 75,
         "programs": "M.Sc. Computer Simulation in Science",
         "intakes": "Winter 2027 · October start",
-        "applicationWindow": "Open now — checked 2026-12-05 on the programme page: winter only; Winter '27/28 uni-assist window 15 Nov 2026–15 Apr 2027 per banner, but the FAQ says 31 Mar — treat 31 Mar 2027 as the safe deadline.",
+        "applicationWindow": "Checked 2026-12-05 on the programme page: winter only; Winter '27/28 uni-assist window 15 Nov 2026–15 Apr 2027 per banner, but the FAQ says 31 Mar — treat 31 Mar 2027 as the safe deadline.",
         "tuition": "€0 tuition",
         "semesterFee": "€358.05 for Winter 2026/27",
         "applicationRoute": "uni-assist, then CSiS scientific check (possible online maths/programming test)",
@@ -3925,7 +4018,8 @@
         "swe": 922,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-03-31"
       },
       "detail": {
         "summary": "M.Sc. Computer Simulation in Science is English-completable at University of Wuppertal. Admissions (2026-12-05): Open now; see the application window column.",
@@ -3986,8 +4080,8 @@
       "label": "Chemnitz University of Technology",
       "sublabel": "Chemnitz, Saxony",
       "tags": [
-        "Opens Apr ’27",
-        "Tuition-free"
+        "Tuition-free",
+        "Winter ’27"
       ],
       "location": {
         "lat": 50.8388,
@@ -4016,7 +4110,8 @@
         "swe": 695,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "M.Sc. Web Engineering is English-completable at Chemnitz University of Technology. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -4087,6 +4182,7 @@
       "tags": [
         "Dates unverified",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -4116,7 +4212,8 @@
         "swe": 374,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": ""
       },
       "detail": {
         "summary": "M.Sc. Data Science and Machine Learning; M.Sc. Engineering of Socio-Technical Systems is English-completable at University of Oldenburg. Admissions (2026-12-05): Dates unverified; see the application window column.",
@@ -4171,7 +4268,8 @@
       "tags": [
         "Opens Dec ’26",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 49.748,
@@ -4200,7 +4298,8 @@
         "swe": 727,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": ""
       },
       "detail": {
         "summary": "M.Sc. Data Science is English-completable at Trier University. Admissions (2026-12-05): Opens Dec ’26; see the application window column.",
@@ -4260,6 +4359,7 @@
         "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -4289,7 +4389,8 @@
         "ds": 829,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-30"
+        "summerDeadline": "2026-11-30",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "M.Sc. Computer Science is English-completable at Paderborn University. Admissions (2026-12-05): Closed now; see the application window column.",
@@ -4349,8 +4450,8 @@
       "label": "University of Siegen",
       "sublabel": "Siegen, North Rhine-Westphalia",
       "tags": [
-        "Opens Jan ’27",
-        "Tuition-free"
+        "Tuition-free",
+        "Winter ’27"
       ],
       "location": {
         "lat": 50.907,
@@ -4379,7 +4480,8 @@
         "swe": 657,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-04-30"
       },
       "detail": {
         "summary": "International M.Sc. Computer Science is English-completable at University of Siegen. Admissions (2026-12-05): Opens Jan ’27; see the application window column.",
@@ -4431,6 +4533,7 @@
         "Dates unverified",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -4460,7 +4563,8 @@
         "swe": 838,
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-12-15"
+        "summerDeadline": "2026-12-15",
+        "winterDeadline": ""
       },
       "detail": {
         "summary": "M.Sc. Cognitive Science is English-completable at Osnabrück University. Admissions (2026-12-05): Dates unverified; see the application window column.",
@@ -4521,8 +4625,8 @@
       "label": "Leuphana University Lüneburg",
       "sublabel": "Lüneburg, Lower Saxony (Hamburg commuter belt)",
       "tags": [
-        "Closed now",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -4552,7 +4656,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely. AI & Data Science (from WS27/28): 30 ECTS maths/CS met, 10 ECTS AI/ML met (AI + lab + data mining ≈11), bachelor ≥81% met, IELTS 7.0 met; GRE optional. Winter only, deadline 1 May 2027 (conflict with 1 Jun). Combined BSc+MSc check: Rules are not stated as bachelor-only, but the BSc alone already meets 30 ECTS maths/CS and 10 ECTS AI/ML, so the MSc only strengthens the file. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No tuition recorded; semester contribution, uni-assist fee and living costs remain separate.",
         "reviewScope": "Added 2026-12-05 via the Berlin/Hamburg ~1-hour commuter-belt ≤3,200 rule (Lüneburg ~30 min by train to Hamburg). Rank, programme, admission, fee and campus checked on official pages and EduRank 2026.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-05-01"
       },
       "detail": {
         "summary": "Free, English-taught data-science master 30 minutes from Hamburg, becoming an AI & Data Science M.Sc. from winter 2027/28. Admissions (2026-12-05): Closed now; see the application window column.",
@@ -4619,6 +4724,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -4648,7 +4754,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely. AI M.Sc. (deadline 15 Jan 2027): no GPA minimum and IELTS accepted; maths breadth (21 local cr incl. discrete, linear algebra, statistics), programming/SE and AI/data mining match the listed areas. Risk: 'theoretical computer science' and ML depth are judged by the board — no automata/computability course, ML only via AI and data mining (MSc deep-learning coursework not yet completed). Apply via uni-assist now. Combined BSc+MSc check: FAQ frames prerequisites as bachelor content and excludes certificate courses; whether MSc credits count is not stated (regulations page 404). BSc AI + AI lab + data mining (~11 ECTS) carry the ML case on their own; MSc is supporting evidence only. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Computer Science M.Sc. is German-taught (excluded).",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "BTU offers tuition-free English Artificial Intelligence and Cyber Security routes at its Cottbus campus; the commute to Berlin is long and best treated as a regional or hybrid option. Admissions (2026-12-05): Open now; see the application window column.",
@@ -4710,9 +4817,10 @@
       "abbr": "HTW",
       "sublabel": "Berlin",
       "tags": [
-        "Open now",
+        "Closed now",
         "Tuition fee",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 52.493,
@@ -4731,7 +4839,7 @@
         "applicationFee": 0,
         "programs": "M.Sc. Project Management and Data Science",
         "intakes": "Summer 2027 · April start; Winter 2027 · October start",
-        "applicationWindow": "Open now — checked 2026-12-05 on the programme page: Summer '27 window 1 May–31 Aug 2026 (closed); Winter '27/28 1 Nov 2026–28 Feb 2027 (open now, 'currently accepting applications'); Summer '28 1 May–31 Aug 2027.",
+        "applicationWindow": "Checked 2026-12-05 on the programme page: Summer '27 window 1 May–31 Aug 2026 (closed); Winter '27/28 1 Nov 2026–28 Feb 2027 (open now, 'currently accepting applications'); Summer '28 1 May–31 Aug 2027.",
         "tuition": "EUR 17,600 total, paid in four EUR 4,400 semester instalments, plus contributions.",
         "semesterFee": "€375.30 for Winter 2026/27",
         "applicationRoute": "Direct MPMD online application form (programme page); no uni-assist for this programme, although HTW routes non-EU applicants to its other masters through it",
@@ -4741,7 +4849,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (funding blocker). Project Management & Data Science (winter, to 28 Feb 2027): ≥180 ECTS met; ≥1 year post-bachelor work met with ~4.3 years (>2 years earns extra ranking points); IELTS 7.5 reaches the C1 top band. Off her research direction (management-oriented) and €17,600 total tuition fails the tuition-free/full-funding preference. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "Tuition fee (€17,600 total): the programme states no HTW scholarships are available. No full tuition-and-living funding package is verified; DAAD suggestions are not an award.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-08-31"
+        "summerDeadline": "2026-08-31",
+        "winterDeadline": "2027-02-28"
       },
       "detail": {
         "summary": "HTW's English continuing-education master's combines data analytics with international project management and remains under the tuition ceiling at €4,400 per semester. Admissions (2026-12-05): Open now; see the application window column.",
@@ -4799,8 +4908,8 @@
       "abbr": "HWR",
       "sublabel": "Berlin",
       "tags": [
-        "Opens Mar ’27",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -4829,7 +4938,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain (business credits). BI & Process Management: 210 ECTS met via conversion, informatics and quantitative/database 10-ECTS blocks met; 10 ECTS business administration — economics + accounting ≈8 ECTS. IELTS 6.0 met. Winter 15 Mar–15 May 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-05-15"
       },
       "detail": {
         "summary": "HWR's tuition-free English MSc is a focused Business Information Systems option covering business intelligence, big data, databases and IT-enabled process management rather than general Computer Science. Admissions (2026-12-05): Opens Mar ’27; see the application window column.",
@@ -4895,8 +5005,8 @@
       "abbr": "BHT",
       "sublabel": "Berlin",
       "tags": [
-        "Opens May ’27",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -4926,7 +5036,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (DS) / Uncertain (ICE). Data Science: ≥20 maths/stats and ≥25 CS met, B2 met. ICE M.Eng.: EE/computer-engineering field named, CS not. Both winter, uni-assist 2 May–15 Jun 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Berlin/Hamburg commuter-belt catalogue sweep 2026-12-05 added: M.Eng. Information and Communications Engineering. Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-06-15"
       },
       "detail": {
         "summary": "BHT provides a tuition-free, entirely English and practice-oriented Data Science MSc in Berlin for applicants with documented mathematics, statistics and Computer Science coverage. Admissions (2026-12-05): Opens May ’27; see the application window column.",
@@ -4988,8 +5099,8 @@
       "abbr": "Frankfurt UAS",
       "sublabel": "Frankfurt am Main, Hesse",
       "tags": [
-        "Opens Jan ’27",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -5018,7 +5129,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (winter). High Integrity Systems: English, no NC; earlier evidence asks ≥70% CS content and grade ≤1.8 — both met by her CSE bachelor (grade ≈1.3 by the modified Bavarian formula). Winter only, international deadline 15 Apr 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-04-15"
       },
       "detail": {
         "summary": "Frankfurt UAS gives Frankfurt am Main a public, tuition-free local option through two English technical master's programmes; High Integrity Systems is the stronger match for a software-engineering background. Admissions (2026-12-05): Opens Jan ’27; see the application window column.",
@@ -5099,8 +5211,8 @@
       "label": "University of Cologne",
       "sublabel": "Cologne, North Rhine-Westphalia",
       "tags": [
-        "Opens Apr ’27",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -5130,7 +5242,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (BAE) / Uncertain (CompSci). Business Analytics & Econometrics: 48 ECTS quantitative route (maths, statistics, databases, informatics) met; IELTS 5.5 met. Computational Sciences: 21 CP maths/CS met; 12 CP in a specialisation field — physics ≈11. Winter only (15 Jun / 15 Jul 2027). Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": "2027-06-15"
       },
       "detail": {
         "summary": "The University of Cologne supplies two English quantitative-computing routes in Cologne. Business Analytics & Econometrics admits a CS-heavy quantitative transcript, while Computational Sciences adds a mandatory natural-science specialisation. Admissions (2026-12-05): Opens Apr ’27; see the application window column.",
@@ -5196,9 +5309,10 @@
       "abbr": "TH Köln",
       "sublabel": "Cologne, North Rhine-Westphalia",
       "tags": [
-        "Opens Mar ’27",
+        "Closed now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -5228,7 +5342,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (winter). Digital Sciences: ≥80 ECTS CS/information fields met, IELTS 6.0 met; motivation video and interview. Summer closed 31 Oct; winter early Mar–30 Apr 2027. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Web Science discontinued.",
-        "summerDeadline": "2026-10-31"
+        "summerDeadline": "2026-10-31",
+        "winterDeadline": "2027-03-31"
       },
       "detail": {
         "summary": "TH Köln is a practical public applied-sciences option physically covering Cologne through the English Data and Information Science specialisation at Südstadt Campus. Admissions (2026-12-05): Opens Mar ’27; see the application window column.",
@@ -5295,6 +5410,7 @@
       "tags": [
         "Dates unverified",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -5324,7 +5440,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain. ESDS & RS: 35 ECTS in listed fields incl. data science (data mining, databases, AI plausibly count) but 5 ECTS statistics borderline (≈4.9); domain shift to earth science. Site unreachable. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Data Science M.Sc. is German-partly-English with German C1 — excluded.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": ""
       },
       "detail": {
         "summary": "Leipzig's English option is a specialised environmental data-science and remote-sensing degree rather than general Computer Science, but it explicitly accepts qualifying CS/Data Science backgrounds and makes data methods central to the curriculum. Admissions (2026-12-05): Dates unverified; see the application window column.",
@@ -5392,7 +5509,8 @@
       "tags": [
         "Open now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 53.4635028,
@@ -5410,8 +5528,8 @@
         "nonEuTuition": 0,
         "applicationFee": 0,
         "programs": "M.Sc. Data Science; M.Sc. Information and Communication Systems (English; engineering bachelor); M.Sc. Computer Science (predominantly English, no German proof; foreign-bachelor eligibility to be confirmed with TUHH)",
-        "intakes": "Winter 2027 · October start",
-        "applicationWindow": "Open now — Checked 2026-12-05 on official pages (no year printed): Data Science and Information and Communication Systems winter only; non-EU pre-check and online application 1 Dec–1 Mar (Winter '27/28, open now). EU 1 Jun–15 Jul. Computer Science: Summer '27 1 Dec 2026–15 Jan 2027 (open admission, required pre-check); winter window 1 Dec–1 Mar (application page) vs 1 Jun–15 Jul (programme page) — conflict.",
+        "intakes": "Summer 2027 · April start; Winter 2027 · October start",
+        "applicationWindow": "Open now — Checked 2026-12-05 on official pages (no year printed): Data Science and Information and Communication Systems winter only; non-EU pre-check and online application 1 Dec–1 Mar (Winter '27/28, open now). EU 1 Jun–15 Jul. Computer Science: Summer '27 1 Dec 2026–15 Jan 2027 (open admission, required pre-check); winter window 1 Dec–1 Mar (application page) vs 1 Jun–15 Jul (programme page) — conflict. TUHH's dated application page confirms 1 Dec 2026–15 Jan 2027 (summer CS) and 1 Dec 2026–1 Mar 2027 (winter, all English masters).",
         "tuition": "€0 tuition",
         "semesterFee": "€400.00 for Winter 2026/27",
         "applicationRoute": "Direct TUHH portal (tune.tuhh.de) with pre-check; uni-assist not mentioned",
@@ -5421,7 +5539,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (DS/CS) / Uncertain (ICS). Data Science (winter, to 1 Mar 2027): strong CS and maths, very good grades — met; English minimum unstated, IELTS 7.5 safe. CS (summer to 15 Jan 2027): open admission, content matches; foreign-bachelor eligibility pending the user's own check with TUHH. ICS expects an EE/CE bachelor. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Computer Science M.Sc. added 2026-12-05 at the user's request pending their own check of foreign-bachelor eligibility. Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-03-01"
       },
       "detail": {
         "summary": "TUHH gives Hamburg a tuition-free, technically strong English master through Data Science, applied for directly in the university's own portal with no uni-assist step; it enters the shortlist on the listed-city rank exception, not the nationwide top-1,000 limit. Admissions (2026-12-05): Open now; see the application window column.",
@@ -5500,6 +5619,10 @@
           {
             "title": "TUHH Computer Science M.Sc.",
             "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/masters-programs/computer-science"
+          },
+          {
+            "title": "TUHH – application periods 2026/27",
+            "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/application"
           }
         ]
       }
@@ -5513,6 +5636,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -5542,7 +5666,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Uncertain. ICE (to 15 Jan): needs 210 ECTS in EE or related — 148 local cr ≈240 ECTS if HAW accepts the conversion; EE-adjacent content (circuits, electronics, digital, data communication, embedded ≈22 local cr) may satisfy 'related'. English B2 met. Off her AI research focus. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-07-15"
       },
       "detail": {
         "summary": "HAW Hamburg qualifies only through Information and Communications Engineering — a fully English, tuition-free course with both intakes — on the same basis as the Stuttgart INFOTECH row; its German-taught Computer Science master is excluded. Admissions (2026-12-05): Open now; see the application window column.",
@@ -5615,6 +5740,7 @@
         "Open now",
         "Tuition-free",
         "Summer ’27",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -5643,7 +5769,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Unlikely. Medical Informatics (open to 15 Jan 2027) requires medical informatics or CS with a healthcare minor / basic medical knowledge; transcript has only Intro to Bioinformatics (3 cr). Embedded Systems Eng. (winter) needs control engineering and signal processing — not on transcript. Digital Transformation (winter) is the plausible fit: CS + software engineering + digital systems, IELTS 6.5 met. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated. Route corrected: VPD is mandatory.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-06-15"
       },
       "detail": {
         "summary": "FH Dortmund covers the listed city of Dortmund with two tuition-free, fully English computing master's programmes that accept a foreign CS bachelor at grade 2.5 with no German requirement, applied for directly after a mandatory pre-check. Admissions (2026-12-05): Open now; see the application window column.",
@@ -5726,7 +5853,8 @@
       "tags": [
         "Open now",
         "Tuition fee",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 48.7802741,
@@ -5740,7 +5868,7 @@
         "applicationFee": 0,
         "programs": "M.Sc. Software Technology",
         "intakes": "Summer 2027 · April start; Winter 2027 · October start",
-        "applicationWindow": "Open now — checked 2026-12-05 on official pages (no year printed): Summer '27 regular deadline 31 Aug 2026 (closed), additional deadline 15 Jan 2027 only if places remain; Winter '27/28 regular deadline 28 Feb 2027, additional 15 Jul 2027.",
+        "applicationWindow": "Open now — checked 2026-12-05 on official pages (no year printed): Summer '27 regular deadline 31 Aug 2026 (closed), additional deadline 15 Jan 2027 only if places remain; Winter '27/28 regular deadline 28 Feb 2027, additional 15 Jul 2027. The additional deadline runs only 'if study places remain'; the winter window's opening date is not printed.",
         "tuition": "€1,500 per semester for non-EU students (Baden-Württemberg international tuition)",
         "semesterFee": "€180.50 per semester on the programme page (a June 2024 figure); DAAD gives about €190 — confirm the current amount",
         "applicationRoute": "Direct on the HFT application portal (no uni-assist); foreign degrees need certificate recognition by Studienkolleg Konstanz",
@@ -5750,7 +5878,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Likely (funding blocker). Software Technology: ≥210 ECTS (≈240), above-average CS degree, OOP/SE/databases/algorithms/distributed-type content all present; IELTS 6.5 met; needs two recommendation letters. Summer only via the 15 Jan additional round if places remain; winter regular 28 Feb 2027. €1,500 tuition needs funding. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course.",
         "funding": "Paid tuition: a complete tuition-and-living funding package is required under Tanima’s preference; no award is verified.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2027-01-15"
+        "summerDeadline": "2027-01-15",
+        "winterDeadline": "2027-02-28"
       },
       "detail": {
         "summary": "HFT Stuttgart covers the listed city of Stuttgart with a fully English software-technology master's that has no German requirement, accepts a foreign CS bachelor of 210 ECTS or more and charges only Baden-Württemberg's €1,500 non-EU fee per semester. Admissions (2026-12-05): Open now; see the application window column.",
@@ -5814,9 +5943,10 @@
       "abbr": "FH Aachen",
       "sublabel": "Aachen, North Rhine-Westphalia",
       "tags": [
-        "Opens May ’27",
+        "Closed now",
         "Tuition-free",
-        "Summer ’27"
+        "Summer ’27",
+        "Winter ’27"
       ],
       "location": {
         "lat": 50.7594661,
@@ -5840,7 +5970,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Fails (GRE). Non-EHEA bachelors must submit a GRE General Test — none; business administration 10 CP vs her ≈5 local credits; only the bachelor counts (MSc explicitly not considered). IELTS 7.0 with 6.5 per band met.",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": "2026-11-30"
+        "summerDeadline": "2026-11-30",
+        "winterDeadline": "2027-05-31"
       },
       "detail": {
         "summary": "FH Aachen covers the listed city of Aachen with a tuition-free information-systems master's that the university states can be completed entirely in English with no German proof, applied for directly; it mixes business and computing and sets a 1.90 applicant-mark cut-off and a GRE for non-EHEA degrees. Admissions (2026-12-05): Opens May ’27; see the application window column.",
@@ -5907,6 +6038,7 @@
       "tags": [
         "Dates unverified",
         "Tuition-free",
+        "Winter ’27",
         "uni-assist"
       ],
       "location": {
@@ -5936,7 +6068,8 @@
         "studentChecks": "Tanima fit (2026-12-05): Unlikely. Agrobioinformatics expects a closely related (bio/agri-informatics) bachelor; C1 met. Basis: MSc CSE (Data Science major, DIU, 42 credits) completed — convocation Feb 2027; adds Advanced AI, Deep Learning, Advanced Data Analytics, Algorithms for Data Science, Cloud Computing for Data Analytics, Data Visualization, Advanced DBMS (CV-listed), no theoretical-CS or statistics course. BSc transcript 148 local credits (no official DIU ECTS equivalence; ECTS figures here use TU Dresden's published 240/148 formula — other universities convert differently, e.g. BHT credits non-EU four-year degrees with 180 ECTS), CGPA 3.83 (modified Bavarian formula with the transcript's UGC scale, max 4.00, pass 2.00: 1.255 ≈ 1.3), IELTS 7.5 (R7.0/W6.5), no GRE, ~4.3 yrs software/AI work, no separately titled theory-of-computation course; statistics & probability is one 3-credit course (≈4.9 ECTS).",
         "funding": "No ordinary programme tuition recorded; semester contributions, applications and living costs remain separate. Personal exemptions and programme changes require rechecking.",
         "reviewScope": "Admissions re-checked 2026-12-05 (Summer ’27 and Winter ’27/28 windows, route, fee, requirements) against official pages; DAAD only where stated.",
-        "summerDeadline": ""
+        "summerDeadline": "",
+        "winterDeadline": ""
       },
       "detail": {
         "summary": "Giessen qualifies nationwide on its English M.Sc. Agrobioinformatics, a crop-science degree with a computational core that names Computer Science, Data Science and Bioinformatics as relevant bachelors, charges no tuition and requires no German. Admissions (2026-12-05): Dates unverified; see the application window column.",

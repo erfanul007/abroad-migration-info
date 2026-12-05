@@ -290,15 +290,15 @@ describe("supplementary datasets", () => {
   it("uses one clear chip per question: status, tuition, summer start, route", () => {
     const rows = getDatasets("germany").universities?.rows ?? [];
     const idsWith = (tag: string) => rows.filter((row) => row.tags?.includes(tag)).map((row) => row.id).sort();
-    // status: can she apply today? exactly one per row
+    // status: can she apply for Summer 2027 today? at most one per row (winter-only rows need none)
     const openingTag = /^Opens (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ’(26|27)$/;
     const fixedStatus = new Set(["Open now", "Closed now", "Dates unverified"]);
     const isStatus = (tag: string) => fixedStatus.has(tag) || openingTag.test(tag);
     const tuition = new Set(["Tuition-free", "Tuition fee", "Tuition unclear"]);
-    const other = new Set(["Summer ’27", "uni-assist"]);
+    const other = new Set(["Summer ’27", "Winter ’27", "uni-assist"]);
 
     expect(rows.flatMap((row) => row.tags ?? []).filter((tag) => !isStatus(tag) && !tuition.has(tag) && !other.has(tag))).toEqual([]);
-    expect(rows.filter((row) => (row.tags ?? []).filter(isStatus).length !== 1).map((row) => row.id)).toEqual([]);
+    expect(rows.filter((row) => (row.tags ?? []).filter(isStatus).length > 1).map((row) => row.id)).toEqual([]);
     expect(rows.filter((row) => (row.tags ?? []).filter((t) => tuition.has(t)).length !== 1).map((row) => row.id)).toEqual([]);
 
     // tuition chip agrees with the recorded non-EU tuition
@@ -311,6 +311,10 @@ describe("supplementary datasets", () => {
     for (const row of rows) {
       if (row.values.summerDeadline) expect(row.tags, `${row.id} has a summer deadline`).toContain("Summer ’27");
     }
+    // deadline columns hold an ISO date, an ISO week, or nothing
+    for (const row of rows) for (const id of ["summerDeadline", "winterDeadline"]) {
+      expect(String(row.values[id] ?? ""), `${row.id} ${id}`).toMatch(/^(\d{4}-\d{2}-\d{2}|\d{4}-W\d{2})?$/);
+    }
     // the uni-assist chip mirrors the documented route: a full uni-assist application or a uni-assist VPD
     const usesUniAssist = (route: string) => /uni-assist/i.test(route) && !/(no|not|without)[^;.]{0,20}uni-assist|uni-assist (not|is not)/i.test(route);
     for (const row of rows) {
@@ -320,10 +324,19 @@ describe("supplementary datasets", () => {
     for (const row of idsWith("Open now")) {
       expect(String(rows.find((r) => r.id === row)?.values.applicationWindow), `${row} explains its open state`).toMatch(/open now/i);
     }
+    // status is about Summer 2027 only, so it must agree with the summer chip and summer deadline (as of the review date)
+    for (const row of rows) {
+      const summer = String(row.values.summerDeadline ?? "");
+      const intakes = String(row.values.intakes ?? "");
+      expect(row.tags?.includes("Summer ’27"), `${row.id} summer chip matches intakes`).toBe(intakes.includes("Summer 2027"));
+      expect(row.tags?.includes("Winter ’27"), `${row.id} winter chip matches intakes`).toBe(intakes.includes("Winter 2027"));
+      if (!row.tags?.includes("Summer ’27")) expect(row.tags?.some((t) => t === "Open now" || t === "Closed now"), `${row.id} winter-only has no summer status`).toBe(false);
+      else if (summer && summer < "2026-12-05") expect(row.tags, `${row.id} summer closed`).toContain("Closed now");
+      else expect(row.tags, `${row.id} summer not closed`).not.toContain("Closed now");
+    }
     expect(idsWith("Open now")).toEqual([
       "augsburg", "bayreuth", "btu-cottbus", "fh-dortmund", "freiburg", "haw-hamburg", "heidelberg", "hft-stuttgart",
-      "htw-berlin", "kassel", "kiel", "kit", "marburg", "muenster", "rptu-kaiserslautern", "ruhr-bochum", "rwth-aachen",
-      "stuttgart", "tu-berlin", "tu-darmstadt", "tu-dortmund", "tuhh", "wuppertal",
+      "kassel", "kiel", "kit", "marburg", "muenster", "stuttgart", "tu-berlin", "tu-darmstadt", "tu-dortmund", "tuhh",
     ]);
     expect(idsWith("Tuition unclear")).toEqual(["tum"]);
   });

@@ -17,7 +17,7 @@ import { ImmigrationEvidence } from "@/components/dataset/ImmigrationEvidence";
 import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { DatasetToolbar } from "@/components/dataset/DatasetToolbar";
-import { deadlineSortKey, formatDeadline, formatNumber } from "@/lib/formatters";
+import { deadlineSortKey, formatDeadline, formatNumber, isDeadlinePast } from "@/lib/formatters";
 import { describeTag } from "@/lib/tagInfo";
 import { getCityFacts, getDatasets } from "@/lib/data";
 import { CityInfo } from "@/components/dataset/CityInfo";
@@ -154,12 +154,12 @@ export function DatasetTable({ dataset }: { dataset: ComparativeDataset }) {
         header: col.shortLabel ?? col.label,
         accessorFn: (r) => {
           const v = r.values[col.id];
-          if (col.id === "summerDeadline") return deadlineSortKey(String(v ?? ""));
+          if (DEADLINE_IDS.has(col.id)) return deadlineSortKey(String(v ?? ""));
           return typeof v === "number" ? v : undefined;
         },
         cell: ({ row }) => {
           const v = row.original.values[col.id];
-          if (col.id === "summerDeadline") return <span className="whitespace-nowrap tabular-nums">{formatDeadline(String(v ?? ""))}</span>;
+          if (DEADLINE_IDS.has(col.id)) return <DeadlineText value={String(v ?? "")} noIntake={col.id === "summerDeadline" && !row.original.tags?.includes("Summer ’27")} />;
           if (v == null || v === "") return <span className="text-muted-foreground">—</span>;
           if (col.kind === "text") return <span className="whitespace-normal">{String(v)}</span>;
           if (typeof v !== "number") return <span className="text-muted-foreground">—</span>;
@@ -300,6 +300,8 @@ function RowDetail({ dataset, row, contextCols }: { dataset: ComparativeDataset;
                     {num(value)}
                     {col.unit ? <span className="ml-0.5 text-xs text-muted-foreground">{col.unit}</span> : null}
                   </span>
+                ) : DEADLINE_IDS.has(col.id) ? (
+                  <DeadlineText value={String(value)} />
                 ) : (
                   String(value)
                 )}
@@ -342,4 +344,14 @@ function RowDetail({ dataset, row, contextCols }: { dataset: ComparativeDataset;
       )}
     </div>
   );
+}
+
+const DEADLINE_IDS = new Set(["summerDeadline", "winterDeadline"]);
+
+/** Exported for the compare view: a deadline, marked closed once its day has passed (evaluated today, never stored). */
+export function DeadlineText({ value, noIntake = false }: { value: string; noIntake?: boolean }) {
+  if (!value) return <span className="whitespace-nowrap text-muted-foreground">{noIntake ? "Winter only" : "—"}</span>;
+  return isDeadlinePast(value)
+    ? <span className="whitespace-nowrap tabular-nums text-muted-foreground"><span className="font-medium">Closed</span> · <s>{formatDeadline(value)}</s></span>
+    : <span className="whitespace-nowrap tabular-nums">{formatDeadline(value)}</span>;
 }
