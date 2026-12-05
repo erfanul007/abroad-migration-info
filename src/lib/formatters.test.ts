@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { formatScore, formatPercent, formatDate, scoreTier, orderedTiers, tierLabel, tierColor, scoreToGreen, FILL_MIN, FILL_MAX } from "@/lib/formatters";
+import { formatScore, formatPercent, formatDate, formatDeadline, deadlineSortKey, scoreTier, orderedTiers, tierLabel, tierColor, scoreToGreen, FILL_MIN, FILL_MAX } from "@/lib/formatters";
 import { TIERS, INCLUSION_MIN } from "@/lib/config";
 
 describe("formatScore", () => {
@@ -96,5 +96,16 @@ describe("scoreToGreen (choropleth ramp)", () => {
     const lightness = (s: number) => Number(/oklch\(([\d.]+)/.exec(scoreToGreen(s)!)![1]);
     expect(lightness(FILL_MIN)).toBeGreaterThan(lightness(65));
     expect(lightness(65)).toBeGreaterThan(lightness(FILL_MAX));
+  });
+});
+
+describe("formatDeadline", () => {
+  it("formats an exact ISO date en-GB", () => expect(formatDeadline("2027-01-15")).toBe("15/01/2027"));
+  it("formats an ISO week when only the week is known", () => expect(formatDeadline("2027-W03")).toBe("Week 3, 2027"));
+  it("returns an empty string when nothing is known", () => expect(formatDeadline("")).toBe(""));
+  it("sorts weeks by their Monday alongside exact dates", () => {
+    expect(deadlineSortKey("2027-W03")).toBe("2027-01-18");
+    expect(String(deadlineSortKey("2027-01-15")) < String(deadlineSortKey("2027-W03"))).toBe(true);
+    expect(deadlineSortKey("")).toBeUndefined();
   });
 });

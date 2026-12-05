@@ -26,8 +26,8 @@
           "institution": "Daffodil International University",
           "cgpa": 3.83,
           "localCredits": 148,
-          "germanGrade": 1.35,
-          "gradeEvidence": "user-reported; formal conversion document not inspected",
+          "germanGrade": 1.26,
+          "gradeEvidence": "modified Bavarian formula (KMK) applied to the transcript's UGC scale: 1 + 3 × (4.00 − CGPA) / (4.00 − 2.00) = 1.255 (Nmax 4.00, Nmin pass grade D = 2.00); the earlier user-reported 1.35 is superseded; each university applies its own binding conversion",
           "english": {
             "test": "IELTS Academic",
             "date": "2026-08-09",
@@ -37,6 +37,99 @@
             "writing": 6.5,
             "speaking": 7.5
           },
+          "postgraduate": {
+            "degree": "MSc in Computer Science and Engineering, major in Data Science",
+            "institution": "Daffodil International University",
+            "started": "2025-01",
+            "status": "Completed (applicant-reported 2026-12-05); final transcript and degree certificate not yet supplied",
+            "convocation": "2027-02",
+            "credits": 42,
+            "track": "thesis route: 5 core + 3 elective courses (24 credits) and an 18-credit thesis; Data Science major needs ≥2 major-core and ≥2 major-elective courses",
+            "thesis": "Budget-Controlled Comparative Evaluation of Single-Agent and Multi-Agent Orchestration Architectures for Enterprise Document Reasoning",
+            "courses": [
+              "CSE501 Advanced DBMS",
+              "CSE502 Advanced Artificial Intelligence",
+              "CSE511 Algorithms for Data Science",
+              "CSE512 Cloud Computing for Data Analytics",
+              "Advanced Data Science (CV title; no course of that exact name in the DIU outline — code unverified)",
+              "CSE638 Deep Learning",
+              "CSE628 Data Visualization"
+            ],
+            "outlineUrl": "https://daffodilvarsity.edu.bd/department/cse/program/msc-in-cse"
+          },
+          "experience": [
+            {
+              "role": "Software Engineer",
+              "organisation": "Cefalo Bangladesh (Norway-based)",
+              "from": "2022-02",
+              "to": "2024-08"
+            },
+            {
+              "role": "AI Researcher",
+              "organisation": "InfinitiBit (German-based)",
+              "from": "2025-03",
+              "to": "2026-02"
+            },
+            {
+              "role": "Software Engineer (AI agent orchestration)",
+              "organisation": "Optimizely",
+              "from": "2026-02",
+              "to": "present"
+            }
+          ],
+          "subjectCredits": [
+            {
+              "area": "Mathematics and statistics",
+              "courses": "MAT111, MAT121 (incl. linear algebra), MAT131, MAT211, STA133, CSE131 discrete, CSE234 numerical",
+              "localCredits": 21
+            },
+            {
+              "area": "Algorithms and data structures",
+              "courses": "CSE134/135, CSE221/222",
+              "localCredits": 8
+            },
+            {
+              "area": "Theoretical computer science",
+              "courses": "No separately titled automata, formal languages or computability course; compiler design (CSE331) touches formal languages",
+              "localCredits": 0
+            },
+            {
+              "area": "Programming and software engineering",
+              "courses": "CSE122/123, CSE214/215, CSE321, CSE331/332, CSE333, CSE334, CSE417/418, CSE421/422",
+              "localCredits": 25
+            },
+            {
+              "area": "Systems, networks and databases",
+              "courses": "CSE233, CSE311/312, CSE313/314, CSE323/324",
+              "localCredits": 15
+            },
+            {
+              "area": "Computer engineering and electronics",
+              "courses": "CSE132/133, CSE212/213, CSE224/225, CSE231/232, CSE322, CSE423",
+              "localCredits": 22
+            },
+            {
+              "area": "AI, data and modelling",
+              "courses": "CSE412/413 AI, CSE450 data mining, CSE414/415 simulation, CSE235 bioinformatics, CSE444 robotics",
+              "localCredits": 17
+            },
+            {
+              "area": "Physics",
+              "courses": "PHY113, PHY123, PHY124",
+              "localCredits": 7
+            },
+            {
+              "area": "Business and economics",
+              "courses": "ECO314, ACT301",
+              "localCredits": 5
+            },
+            {
+              "area": "MSc AI and data science (postgraduate)",
+              "courses": "CSE502 Advanced AI, CSE638 Deep Learning, CSE506 Advanced Data Analytics, CSE511 Algorithms for Data Science, CSE512 Cloud Computing for Data Analytics, CSE628 Data Visualization, CSE501 Advanced DBMS (CV-listed; transcript not supplied)",
+              "localCredits": 21
+            }
+          ],
+          "gre": "none",
           "language": "English only",
           "intakes": [
             "Summer 2027 first priority",
@@ -44,8 +137,8 @@
           ],
           "preferredCities": [
             "Berlin",
-            "Munich",
             "Hamburg",
+            "Munich",
             "Frankfurt am Main",
             "Cologne"
           ],
@@ -66,19 +159,27 @@
             }
           ],
           "evidence": [
-            "BSc transcript, pages 1–2",
+            "BSc transcript, pages 1–2 (course-level credits)",
             "IELTS report, page 1 (identity matched)",
-            "Applicant CV",
+            "Applicant CV (2-page, 2026)",
             "Applicant motivation-letter guide",
-            "Maintainer instructions on 2026-11-10"
+            "Maintainer instructions on 2026-11-10 and 2026-12-05",
+            "DIU MSc CSE programme outline (official page, read 2026-12-05) and user statement of completion"
           ],
           "checks": [
             "Official historic DIU module descriptions are needed for course-credit mapping.",
             "The supplied transcript is scanned; prepare a searchable copy where required, including Dresden.",
             "Tanima’s degree certificate, relevant university-specific VPD and Ilmenau offer letter were not present in the supplied folder.",
-            "Theoretical-CS equivalence needs particular attention for TU Berlin, TU Hamburg and Hannover."
+            "Theoretical-CS equivalence needs particular attention for TU Berlin, TU Hamburg and Hannover.",
+            "No GRE or GATE score: rules out GRE-mandatory programmes (RWTH, KIT CS, Bayreuth, Kassel CS, TUM, Saarland, Konstanz, Paderborn, Mannheim, Regensburg) unless she sits it.",
+            "About 4.3 years of post-bachelor software/AI work (2022-02 to date, with a gap 2024-09 to 2025-02) satisfies work-experience rules such as HTW MPMD.",
+            "MSc completed (user-reported); the degree certificate follows the February 2027 convocation — request a provisional certificate and the final MSc transcript now for applications closing before then.",
+            "The DIU MSc outline lists 'Theory of Computing' only as a bachelor prerequisite; her MSc courses add machine learning and data science credits but no theoretical-CS credit.",
+            "Universities generally assess the bachelor as the qualifying degree; MSc credits can supplement missing subject areas (ML, data science) where programmes count all prior studies.",
+            "There is no official ECTS equivalence for DIU credits: TU Dresden's published formula gives 240 ECTS for 148 credits over four years, while BHT states non-EU four-year degrees are usually credited with 180 ECTS. Ask DIU for an official credit-system letter (contact hours per credit) and check each programme's own rule, especially for 210-ECTS requirements.",
+            "DIU's 2018 B.Sc. CSE course descriptions are not published online (the current curriculum is a different 154.5-credit version); subject-area equivalence can only be proven with DIU-certified course descriptions."
           ],
-          "lastReviewed": "2026-11-10"
+          "lastReviewed": "2026-12-05"
         }
       }
     ]

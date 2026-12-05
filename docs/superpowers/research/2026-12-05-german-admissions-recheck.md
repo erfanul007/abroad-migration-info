@@ -230,3 +230,14 @@ Legend — status on 2026-12-05: OPEN / CLOSED / NOT YET / NO INTAKE.
 
 ## Giessen — Agrobioinformatics (English, C1)
 - WS only; WS27/28 deadlines "published spring 2027". uni-assist.
+
+## Assumption audit (2026-12-05, browser + web search)
+- **ECTS:** no official DIU/Bangladesh equivalence. Dresden's formula (240/148) is one university's rule; BHT states non-EU four-year degrees are usually credited 180 ECTS; Copenhagen lists Bangladesh as "no uniform university credit system". All ECTS figures in rows are now labelled as Dresden-formula estimates.
+- **German grade:** modified Bavarian formula (KMK; TUM/KU/Landshut pages) with transcript UGC scale Nmax 4.00, Nmin 2.00 → 1.255. User-reported 1.35 superseded.
+- **DIU syllabus:** current B.Sc. CSE is 154.5 credits (her 2018 batch: 148); 2018 course descriptions not online → content equivalence needs DIU-certified descriptions. MSc outline (42 cr; Theory of Computing only a bachelor prerequisite) read in browser.
+- **FAU (browser):** M.Sc. AI winter only (15 Feb–31 May), €100 non-EU fee, **€4,000/semester non-EU tuition from SS 2027**, GRE General + Maths Subject (>60th pct) or GATE mandatory, ≥15 ECTS theoretical CS & logic, online screening test.
+- **Frankfurt UAS (new site):** HIS winter only, international 15 Apr via uni-assist (opens ~mid-Jan), accredited to 30 Sep 2027.
+- **Trier (browser):** SS 2027 ETM non-EU 15 Dec 2026–15 Jan 2027 via PORTA.
+- **FH Aachen (browser):** non-EHEA summer 15–30 Nov, winter 15–31 May; GRE General mandatory for non-EHEA; only first degree counts; business administration 10 CP.
+- **Humboldt:** CS master needs ≥100 ECTS CS+maths incl. ≥5 theory (algorithms count); HU default German C1 unless programme ZZR states otherwise — ZZR not read.
+- **Leipzig:** official site degraded by a cyberattack (news 4 Dec 2026). **Oldenburg:** HTTP 503.

@@ -22,6 +22,30 @@ export function formatDate(iso: string): string {
   }).format(d);
 }
 
+const ISO_WEEK = /^(\d{4})-W(\d{2})$/;
+
+/** Monday of an ISO week, as YYYY-MM-DD. */
+function isoWeekMonday(year: number, week: number): string {
+  const jan4 = new Date(Date.UTC(year, 0, 4));
+  const monday = new Date(jan4);
+  monday.setUTCDate(jan4.getUTCDate() - ((jan4.getUTCDay() + 6) % 7) + (week - 1) * 7);
+  return monday.toISOString().slice(0, 10);
+}
+
+/** A deadline is an ISO date, an ISO week ("2027-W03") when only the week is known, or "". */
+export function formatDeadline(value: string): string {
+  if (!value) return "";
+  const week = ISO_WEEK.exec(value);
+  if (week) return `Week ${formatNumber(Number(week[2]))}, ${week[1]}`;
+  return formatDate(value);
+}
+
+export function deadlineSortKey(value: string): string | undefined {
+  if (!value) return undefined;
+  const week = ISO_WEEK.exec(value);
+  return week ? isoWeekMonday(Number(week[1]), Number(week[2])) : value;
+}
+
 export type Tier = (typeof TIERS)[number]["id"];
 
 /** Score (0..100) → tier id (first tier whose floor it clears). Rounds to a whole percent FIRST

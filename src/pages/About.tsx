@@ -2,6 +2,7 @@ import { useData } from "@/hooks/useData";
 import { Section } from "@/components/common/Section";
 import { FeedbackForm } from "@/components/about/FeedbackForm";
 import { Card, CardContent } from "@/components/ui/card";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { formatDate, formatNumber } from "@/lib/formatters";
 import {
   Users, Route, SlidersHorizontal, Dot,
@@ -47,6 +48,14 @@ export default function About() {
             <div><div className="font-semibold">{study.degree} · {study.institution}</div>
               <p>CGPA {formatNumber(study.cgpa, 2)} / {formatNumber(4)} · {formatNumber(study.localCredits)} local credits · {study.nationality}</p>
               <p className="text-muted-foreground">German grade approximately {formatNumber(study.germanGrade, 2)} — {study.gradeEvidence}</p>
+              {study.postgraduate && <p>{study.postgraduate.degree} · {study.postgraduate.institution} · since {study.postgraduate.started} — {study.postgraduate.status}; convocation {study.postgraduate.convocation}. {formatNumber(study.postgraduate.credits)} credits, {study.postgraduate.track}. Thesis: “{study.postgraduate.thesis}”. Courses: {study.postgraduate.courses.join("; ")}.</p>}
+              <p className="text-muted-foreground">GRE: {study.gre}</p>
+            </div>
+            <div><p className="font-medium">Experience</p><ul className="list-disc space-y-1 pl-5">{study.experience.map((job) => <li key={job.organisation}>{job.role} · {job.organisation} · {job.from} – {job.to}</li>)}</ul></div>
+            <div><p className="font-medium">Bachelor credits by area (local credit hours)</p>
+              <Table><TableHeader><TableRow><TableHead>Area</TableHead><TableHead>Courses</TableHead><TableHead className="text-right">Credits</TableHead></TableRow></TableHeader>
+                <TableBody>{study.subjectCredits.map((row) => <TableRow key={row.area}><TableCell>{row.area}</TableCell><TableCell className="whitespace-normal text-muted-foreground">{row.courses}</TableCell><TableCell className="text-right">{formatNumber(row.localCredits)}</TableCell></TableRow>)}</TableBody>
+              </Table>
             </div>
             <div><p>{study.english.test}: {formatNumber(study.english.overall, 1)} · tested {formatDate(study.english.date)}</p>
               <p className="text-muted-foreground">Listening {formatNumber(study.english.listening, 1)} · Reading {formatNumber(study.english.reading, 1)} · Writing {formatNumber(study.english.writing, 1)} · Speaking {formatNumber(study.english.speaking, 1)}</p>

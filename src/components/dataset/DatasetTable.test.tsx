@@ -183,6 +183,35 @@ describe("DatasetTable", () => {
     expect(screen.getByText("1 October 2026–30 November 2026")).toBeInTheDocument();
   });
 
+  it("shows the summer international deadline as the last university column", () => {
+    const universities: ComparativeDataset = {
+      kind: "universities",
+      countryId: "germany",
+      title: "Universities",
+      scale: "rank",
+      lastReviewed: "2026-12-05",
+      columns: [
+        { id: "overallRank", label: "Overall world rank", kind: "rank", betterWhen: "low" },
+        { id: "applicationFee", label: "Application", kind: "number", betterWhen: "low", unit: "€" },
+        { id: "summerDeadline", label: "Summer ’27 deadline", kind: "text", betterWhen: "low" },
+      ],
+      rows: [
+        { id: "a", label: "Late University", values: { overallRank: 10, applicationFee: 0, summerDeadline: "2027-W03" } },
+        { id: "b", label: "Early University", values: { overallRank: 20, applicationFee: 0, summerDeadline: "2026-11-30" } },
+        { id: "c", label: "Winter University", values: { overallRank: 30, applicationFee: 0, summerDeadline: "" } },
+      ],
+    };
+
+    render(<DatasetTable dataset={universities} />);
+    const headers = screen.getAllByRole("columnheader");
+    expect(headers[headers.length - 1]).toHaveTextContent("Summer ’27 deadline");
+    expect(screen.getByText("30/11/2026")).toBeInTheDocument();
+    expect(screen.getByText("Week 3, 2027")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Summer ’27 deadline" }));
+    expect(within(screen.getAllByRole("row")[1]).getByText("Early University")).toBeInTheDocument();
+    expect(within(screen.getAllByRole("row")[3]).getByText("Winter University")).toBeInTheDocument();
+  });
+
   it("shows a Summer '27 chip only beside tagged university names", () => {
     const universities: ComparativeDataset = {
       kind: "universities",

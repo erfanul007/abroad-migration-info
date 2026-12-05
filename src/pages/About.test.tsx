@@ -13,5 +13,9 @@ describe("applicant study profile", () => {
     expect(screen.getByText(/TU Ilmenau/)).toBeInTheDocument();
     expect(screen.getByText(/offer letter not inspected/i)).toBeInTheDocument();
     expect(screen.getByText("Erfanul Bhuiyan")).toBeInTheDocument();
+    expect(screen.getByText(/convocation 2027-02/i)).toBeInTheDocument();
+    expect(screen.getByText(/InfinitiBit/)).toBeInTheDocument();
+    expect(screen.getByRole("cell", { name: "Theoretical computer science" })).toBeInTheDocument();
+    expect(screen.getByText(/GRE: none/)).toBeInTheDocument();
   });
 });

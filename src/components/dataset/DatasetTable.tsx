@@ -17,7 +17,7 @@ import { ImmigrationEvidence } from "@/components/dataset/ImmigrationEvidence";
 import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { DatasetToolbar } from "@/components/dataset/DatasetToolbar";
-import { formatNumber } from "@/lib/formatters";
+import { deadlineSortKey, formatDeadline, formatNumber } from "@/lib/formatters";
 import { bestValue, rowOverall, deriveFacets, filterDatasetRows, type DatasetFilter } from "@/lib/datasets";
 import { cn } from "@/lib/utils";
 
@@ -47,7 +47,7 @@ export function DatasetTable({ dataset }: { dataset: ComparativeDataset }) {
     () => dataset.columns.filter((column) => !(isScore
       ? column.kind === "score"
       : dataset.kind === "universities"
-        ? column.kind === "rank" || column.id === "nonEuTuition" || column.id === "applicationFee"
+        ? column.kind === "rank" || column.id === "nonEuTuition" || column.id === "applicationFee" || column.id === "summerDeadline"
         : true)),
     [dataset, isScore],
   );
@@ -56,7 +56,7 @@ export function DatasetTable({ dataset }: { dataset: ComparativeDataset }) {
       const visibleColumns = dataset.columns.filter((column) => isScore
         ? column.kind === "score"
         : dataset.kind === "universities"
-          ? column.kind === "rank" || column.id === "nonEuTuition" || column.id === "applicationFee"
+          ? column.kind === "rank" || column.id === "nonEuTuition" || column.id === "applicationFee" || column.id === "summerDeadline"
           : true);
 
       return isScore
@@ -139,10 +139,12 @@ export function DatasetTable({ dataset }: { dataset: ComparativeDataset }) {
         header: col.shortLabel ?? col.label,
         accessorFn: (r) => {
           const v = r.values[col.id];
+          if (col.id === "summerDeadline") return deadlineSortKey(String(v ?? ""));
           return typeof v === "number" ? v : undefined;
         },
         cell: ({ row }) => {
           const v = row.original.values[col.id];
+          if (col.id === "summerDeadline") return <span className="whitespace-nowrap tabular-nums">{formatDeadline(String(v ?? ""))}</span>;
           if (v == null || v === "") return <span className="text-muted-foreground">—</span>;
           if (col.kind === "text") return <span className="whitespace-normal">{String(v)}</span>;
           if (typeof v !== "number") return <span className="text-muted-foreground">—</span>;
